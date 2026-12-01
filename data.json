@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 06:56",
+  "updated": "2026-12-01 15:26",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -9,62 +9,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "主角",
-          "artist": "马里奥",
+          "name": "巷口",
+          "artist": "梓渝",
           "trend": "flat"
         },
         {
           "rank": 2,
+          "name": "人质宝贝",
+          "artist": "丁程鑫",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
           "name": "天下有情人 (合唱版)",
           "artist": "澜雨临汀",
           "trend": "flat"
         },
         {
-          "rank": 3,
-          "name": "Namuuhan",
-          "artist": "易烊千玺",
-          "trend": "flat"
-        },
-        {
           "rank": 4,
-          "name": "宿命之外",
-          "artist": "时代少年团",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "传奇",
-          "artist": "李健",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
           "name": "心动一半",
           "artist": "Gareth.T",
           "trend": "flat"
         },
         {
-          "rank": 7,
-          "name": "巴拉莱卡（The Rod）",
-          "artist": "门尼",
+          "rank": 5,
+          "name": "25°C",
+          "artist": "万妮达Vinida Weng",
           "trend": "flat"
         },
         {
-          "rank": 8,
-          "name": "沙痕",
-          "artist": "刘宇",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "name": "一眼万年",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
+          "rank": 7,
+          "name": "梦游记 (Live)",
+          "artist": "周深",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "传奇",
+          "artist": "李健",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "开口前 (Live)",
+          "artist": "容祖儿/薛之谦/周深/刘宇宁",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "Love Love Love (Live)",
-          "artist": "刘耀文",
+          "name": "祝你一路顺风 (Live)",
+          "artist": "任贤齐/陈楚生",
           "trend": "flat"
         }
       ]
@@ -77,62 +77,62 @@
       "songs": [
         {
           "rank": 1,
+          "name": "巷口",
+          "artist": "梓渝",
+          "trend": "flat"
+        },
+        {
+          "rank": 2,
+          "name": "人质宝贝",
+          "artist": "丁程鑫",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
           "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
           "artist": "BESTie (베스티)",
           "trend": "flat"
         },
         {
-          "rank": 2,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
+          "rank": 4,
           "name": "我不难过",
           "artist": "孙燕姿",
           "trend": "flat"
         },
         {
-          "rank": 4,
-          "name": "慌啥子嘛 (赵本山版)",
-          "artist": "赵本山",
-          "trend": "flat"
-        },
-        {
           "rank": 5,
-          "name": "time machine (feat. aren park)",
-          "artist": "mj apanay/aren park",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "愿与愁",
-          "artist": "林俊杰",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
-          "name": "我怀念的",
-          "artist": "孙燕姿",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
-          "name": "趁早",
-          "artist": "张惠妹",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
           "name": "一眼万年",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
+          "rank": 7,
+          "name": "趁早",
+          "artist": "张惠妹",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "time machine (feat. aren park)",
+          "artist": "mj apanay/aren park",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "愿与愁",
+          "artist": "林俊杰",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "雨爱",
-          "artist": "杨丞琳",
+          "name": "慌啥子嘛 (赵本山版)",
+          "artist": "赵本山",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "开口前 (Live)",
-          "artist": "容祖儿/薛之谦/周深/刘宇宁",
+          "name": "巷口",
+          "artist": "梓渝",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "Namuuhan",
-          "artist": "易烊千玺",
+          "name": "人质宝贝",
+          "artist": "丁程鑫",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "梦游记 (Live)",
-          "artist": "周深",
+          "name": "Lowkey",
+          "artist": "PLAVE (플레이브)/RIIZE (라이즈)",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "饮鸩",
-          "artist": "王奕",
+          "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+          "artist": "EXO (엑소)",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "一眼万年",
-          "artist": "林俊杰",
+          "name": "Unspecial",
+          "artist": "太妍 (태연)",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "time machine (feat. aren park)",
-          "artist": "mj apanay/aren park",
+          "name": "In My Head",
+          "artist": "太妍 (태연)",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
+          "name": "No Rules",
+          "artist": "太妍 (태연)",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "祝你一路顺风 (Live)",
-          "artist": "任贤齐/陈楚生",
+          "name": "Only Lover",
+          "artist": "太妍 (태연)",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "临时角色 (Live)",
-          "artist": "刘宇宁",
+          "name": "Sweet Dreams",
+          "artist": "TOMORROW X TOGETHER (투모로우바이투게더)",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "富有 (Live)",
-          "artist": "黄子弘凡",
+          "name": "Floating",
+          "artist": "太妍 (태연)",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "降温",
-          "artist": "Zzh",
+          "name": "慢冷",
+          "artist": "梁静茹",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "Pale Moonlight",
-          "artist": "宋骏宇/S1ent",
+          "name": "연애의 조건 (LOVE OPTIONS)",
+          "artist": "BESTie",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "渡铃",
-          "artist": "鬼面P/洛天依Official",
+          "name": "WE DON'T PLAY",
+          "artist": "范丞丞/马思唯",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "ON调",
-          "artist": "吉他张/TOYOKI",
+          "name": "心动一半",
+          "artist": "Gareth.T",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "破茧（running to the top）",
-          "artist": "ONE YANG",
+          "name": "我将奔向世界尽头爱你",
+          "artist": "张卓尔",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Gasolina (Slap House)",
-          "artist": "诅咒之翼·Cursewing",
+          "name": "情绪河流",
+          "artist": "金石",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "学功夫练武术",
-          "artist": "概念黁",
+          "name": "没有人像你",
+          "artist": "梁静茹",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "开口前 (Live)",
-          "artist": "容祖儿/薛之谦/周深/刘宇宁/黄子弘凡/希林娜依高/陈立农/喻言/蒋敦豪/王一珩OneSD/R.E.D",
+          "name": "Love You Till the End",
+          "artist": "PPF",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "遐想",
-          "artist": "郑润泽",
+          "name": "25°C",
+          "artist": "万妮达Vinida Weng",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "1000 winters",
-          "artist": "小北LinY",
+          "name": "烟",
+          "artist": "藤竹京",
           "trend": "flat"
         }
       ]
@@ -349,62 +349,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "冬天又来临",
-          "artist": "罗言",
-          "trend": "flat"
-        },
-        {
-          "rank": 2,
-          "name": "慌啥子嘛",
-          "artist": "赵本山",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
-          "name": "Hong Kong (feat. 王菲季候风)",
-          "artist": "The Weeknd",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
           "name": "心动一半",
           "artist": "Gareth.T",
           "trend": "flat"
         },
         {
-          "rank": 5,
-          "name": "无 意",
-          "artist": "加木/Demxntia",
+          "rank": 2,
+          "name": "冬天又来临",
+          "artist": "罗言",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "烂奇迹(不小心惹了上帝)",
-          "artist": "杨羊烊",
+          "rank": 3,
+          "name": "慌啥子嘛",
+          "artist": "赵本山",
           "trend": "flat"
         },
         {
-          "rank": 7,
-          "name": "雪化作泪滴 (Old Tape)",
-          "artist": "Cheeze/Trazzy/雾明",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
+          "rank": 4,
           "name": "成全",
           "artist": "江辰",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 5,
+          "name": "25°C",
+          "artist": "万妮达Vinida Weng",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
           "name": "DEPENDS",
           "artist": "XG",
           "trend": "flat"
         },
         {
+          "rank": 7,
+          "name": "烂奇迹(不小心惹了上帝)",
+          "artist": "杨羊烊",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "燃 (Live)",
+          "artist": "容祖儿",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "Light the night",
+          "artist": "小恐龙",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "1000 winters",
-          "artist": "小北LinY",
+          "name": "Kiss My Soul (I want you kiss kiss)",
+          "artist": "Viik潘唯奇",
           "trend": "flat"
         }
       ]
@@ -429,50 +429,50 @@
         },
         {
           "rank": 3,
-          "name": "降温",
-          "artist": "Zzh",
+          "name": "于是",
+          "artist": "郑润泽",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "99",
           "artist": "TizzyT",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "罗生门（Follow）",
-          "artist": "梨冻紧/Wiz_H张子豪",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "name": "time machine (feat. aren park)",
           "artist": "mj apanay/aren park",
           "trend": "flat"
         },
         {
+          "rank": 6,
+          "name": "明知故犯",
+          "artist": "Max李玄",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "降温",
+          "artist": "Zzh",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
-          "name": "茉茉",
-          "artist": "Nzwin 黄跃成",
+          "name": "心动一半",
+          "artist": "Gareth.T",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "如果呢",
-          "artist": "郑润泽",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "恋人",
-          "artist": "李荣浩",
+          "name": "愿与愁",
+          "artist": "林俊杰",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "刘宇宁 - 临时角色 (Live)",
+          "name": "梓渝 - 巷口",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "周深 - 梦游记 (Live)",
+          "name": "黄霄雲 - 契",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "任贤齐、陈楚生 - 祝你一路顺风 (Live)",
+          "name": "白小白 - 该怎么写我",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "周传雄、魏如昀 - 雨爱 (Live)",
+          "name": "鹭卓 - SWERVE",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "容祖儿、薛之谦、周深、刘宇宁、黄子弘凡、希林娜依高、陈立农、...",
+          "name": "李宗斌 - 如果有一天我不再等你",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Tank吕建忠、曾沛慈 - 花香 (Live)",
+          "name": "晴雅儿 - 牵丝戏 (烟嗓女版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "黄子弘凡 - 富有 (Live)",
+          "name": "刘宇 - 烟波柳",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "Gareth.T - 心动一半",
+          "name": "夏婉安、余良 - 执意",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "小笛哥哥 - 分手后我还爱你",
+          "name": "二小姐 - 岁月如笔写春秋",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "江三丰 - 再唱梅花谣",
+          "name": "李俊旭 - 没有谁能比我更爱你",
           "artist": "",
           "trend": "flat"
         }
@@ -559,31 +559,31 @@
         },
         {
           "rank": 2,
-          "name": "赵本山 - 慌啥子嘛",
+          "name": "江三丰 - 再唱梅花谣",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "浅浅微醺 - 窗外的泪光 (窗外照着我的月亮)",
+          "name": "赵本山 - 慌啥子嘛",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "村口吴老二 - 慌啥子嘛",
+          "name": "浅浅微醺 - 窗外的泪光 (窗外照着我的月亮)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "z阿康 - 北京没有你",
+          "name": "村口吴老二 - 慌啥子嘛",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "江三丰 - 再唱梅花谣",
+          "name": "z阿康 - 北京没有你",
           "artist": "",
           "trend": "flat"
         },
@@ -595,7 +595,7 @@
         },
         {
           "rank": 8,
-          "name": "浮生生 - 牡丹亭 (白九版)",
+          "name": "周笙 - 陪你一起走天涯",
           "artist": "",
           "trend": "flat"
         },
@@ -607,7 +607,7 @@
         },
         {
           "rank": 10,
-          "name": "山野葫芦 - 你走以后我才敢说爱你",
+          "name": "张惠妹 - 趁早",
           "artist": "",
           "trend": "flat"
         }
@@ -633,49 +633,49 @@
         },
         {
           "rank": 3,
-          "name": "白小白 - 人生路漫漫",
+          "name": "mj apanay、aren park - time machine (feat. aren park)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "莫文蔚 - 阴天",
+          "name": "白小白 - 人生路漫漫",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "DJ筱轩 - 游京 (奋斗进行曲)",
+          "name": "莫文蔚 - 阴天",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "伯爵Johnny、唐伯虎Annie - 西厢寻他",
+          "name": "可楼 - 隔岸 (女版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "派伟俊、mac ova seas - 左转灯 (1000 Times +1)",
+          "name": "DJ筱轩 - 游京 (奋斗进行曲)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "TINY7 - 零距离的思念",
+          "name": "Nzwin 黄跃成 - 茉茉",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "陈默之 - 冷夜",
+          "name": "派伟俊、mac ova seas - 左转灯 (1000 Times +1)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "供销社乐队 - 我听见了，你的痛苦成立",
+          "name": "TizzyT - 99",
           "artist": "",
           "trend": "flat"
         }
@@ -689,61 +689,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "温柔音综馆 - Cry For Mee (超燃硬曲)",
+          "name": "DJ羊尾 - 岁月不饶人 (尤其是不饶女人)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "DJ JO4B、DJ 7 PABLO ZS、CACAU CHUU - BIG JAMAL (SPEED|Expli...",
+          "name": "不冷. - 哥的冷酷 零下八度 (海绵宝宝进行曲)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "朱明韶 - 为什么这样离开我",
+          "name": "顾莉雅 - 欢欢乐乐中国年",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "Kaozaki - 呀啦啦啦 (佐菲拯救初音计划)",
+          "name": "落笔写风雨 - 给迪米呀给V弥-小花苗民歌",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "小洛ya - Ntsuj Plig Tsis Npuab Cev",
+          "name": "spawncamped、Mthu、oftentimes - she said",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "宝鸽勒 - 曾经的梦全部都为你而做 (无措的我被你遗落的我)",
+          "name": "吴琳Lin - 爱我",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "Vorang王睿 - 八千里路明月照",
+          "name": "YYYu、La Mer、Tide Hymn - falling for u (极致氛围)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "UM、只是情绪交织 - 窒息痛感",
+          "name": "ZERTAL - pyro - slowed",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "朱韵 - 幸好遇见你",
+          "name": "7past - 中意你 (万人大合唱live现场版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "7past - 中意你 (万人大合唱live现场版)",
+          "name": "Me Paj、小洛ya - Kev Hlub Muab Zais Rau Qab Hiav Txwv",
           "artist": "",
           "trend": "flat"
         }
@@ -752,34 +752,34 @@
   ],
   "cross": [
     {
-      "name": "天龙八部之宿敌",
-      "artist": "许嵩",
+      "name": "心动一半",
+      "artist": "Gareth.T",
       "tags": [
         {
-          "label": "QQ音樂#2",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#4",
           "c": "tag-blue"
         },
         {
           "label": "網易雲#4",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#8",
           "c": "tag-green"
         }
       ],
       "count": 4
     },
     {
-      "name": "time machine (feat. aren park)",
-      "artist": "mj apanay/aren park",
+      "name": "巷口",
+      "artist": "梓渝",
       "tags": [
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
         },
         {
@@ -787,41 +787,22 @@
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#6",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#7",
-          "c": "tag-green"
-        }
-      ],
-      "count": 4
-    },
-    {
-      "name": "一眼万年",
-      "artist": "林俊杰",
-      "tags": [
-        {
-          "label": "QQ音樂#9",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#9",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
         }
       ],
       "count": 3
     },
     {
-      "name": "Namuuhan",
-      "artist": "易烊千玺",
+      "name": "人质宝贝",
+      "artist": "丁程鑫",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#2",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
@@ -829,19 +810,95 @@
           "c": "tag-blue"
         }
       ],
-      "count": 2
+      "count": 3
     },
     {
-      "name": "心动一半",
-      "artist": "Gareth.T",
+      "name": "25°C",
+      "artist": "万妮达Vinida Weng",
+      "tags": [
+        {
+          "label": "QQ音樂#5",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#9",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#5",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "tags": [
+        {
+          "label": "QQ音樂#5",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#5",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#9",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "time machine (feat. aren park)",
+      "artist": "mj apanay/aren park",
+      "tags": [
+        {
+          "label": "QQ音樂#8",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#5",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "愿与愁",
+      "artist": "林俊杰",
+      "tags": [
+        {
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#4",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#10",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "一眼万年",
+      "artist": "林俊杰",
       "tags": [
         {
           "label": "QQ音樂#6",
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#4",
-          "c": "tag-green"
+          "label": "QQ音樂#6",
+          "c": "tag-blue"
         }
       ],
       "count": 2
@@ -851,7 +908,7 @@
       "artist": "孙燕姿",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#4",
           "c": "tag-blue"
         },
         {
@@ -862,61 +919,16 @@
       "count": 2
     },
     {
-      "name": "愿与愁",
-      "artist": "林俊杰",
+      "name": "村口吴老二 - 慌啥子嘛",
+      "artist": "",
       "tags": [
         {
-          "label": "QQ音樂#6",
-          "c": "tag-blue"
+          "label": "酷狗#5",
+          "c": "tag-orange"
         },
         {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "恋人",
-      "artist": "李荣浩",
-      "tags": [
-        {
-          "label": "QQ音樂#10",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#10",
-          "c": "tag-green"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "开口前 (Live)",
-      "artist": "容祖儿/薛之谦/周深/刘宇宁",
-      "tags": [
-        {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#8",
-          "c": "tag-green"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "降温",
-      "artist": "Zzh",
-      "tags": [
-        {
-          "label": "網易雲#1",
-          "c": "tag-green"
-        },
-        {
-          "label": "網易雲#3",
-          "c": "tag-green"
+          "label": "酷狗#1",
+          "c": "tag-orange"
         }
       ],
       "count": 2
