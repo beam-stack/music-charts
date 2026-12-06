@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 06:53",
+  "updated": "2026-12-07 07:00",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -15,56 +15,56 @@
         },
         {
           "rank": 2,
-          "name": "巷口",
-          "artist": "梓渝",
+          "name": "万物灵 (Live)",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "慢倍速",
-          "artist": "半吨姐妹",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "成全",
-          "artist": "江辰",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "再唱梅花谣",
           "artist": "江三丰",
           "trend": "flat"
         },
         {
+          "rank": 4,
+          "name": "一壶沸水 (Live)",
+          "artist": "薛之谦",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "不必恳求 (Live)",
+          "artist": "刘宇宁",
+          "trend": "flat"
+        },
+        {
           "rank": 6,
-          "name": "声音的隐喻",
-          "artist": "徐佳莹",
+          "name": "慢倍速",
+          "artist": "半吨姐妹",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "一眼万年",
-          "artist": "林俊杰",
+          "name": "想起你失去你",
+          "artist": "槑槑MEIMEI乐队",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "白日梦醒",
-          "artist": "周太初",
+          "name": "巷口",
+          "artist": "梓渝",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
-          "artist": "EXO (엑소)",
+          "name": "成全",
+          "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "공허해 (空虚)",
-          "artist": "WINNER (위너)",
+          "name": "POSE",
+          "artist": "刘宇",
           "trend": "flat"
         }
       ]
@@ -83,14 +83,14 @@
         },
         {
           "rank": 2,
-          "name": "我不难过",
-          "artist": "孙燕姿",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
+          "name": "我不难过",
+          "artist": "孙燕姿",
           "trend": "flat"
         },
         {
@@ -119,20 +119,20 @@
         },
         {
           "rank": 8,
-          "name": "慌啥子嘛 (赵本山版)",
-          "artist": "赵本山",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
           "name": "雨爱",
           "artist": "杨丞琳",
           "trend": "flat"
         },
         {
+          "rank": 9,
+          "name": "发如雪",
+          "artist": "周杰伦",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "恋人",
-          "artist": "李荣浩",
+          "name": "慌啥子嘛 (赵本山版)",
+          "artist": "赵本山",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "声音的隐喻",
-          "artist": "徐佳莹",
+          "name": "人质宝贝",
+          "artist": "丁程鑫",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "燕子",
-          "artist": "徐佳莹",
+          "name": "万物灵 (Live)",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "百年好合",
-          "artist": "徐佳莹",
+          "name": "10000小时",
+          "artist": "TizzyT",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "纯友谊",
-          "artist": "徐佳莹",
+          "name": "一壶沸水 (Live)",
+          "artist": "薛之谦",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "装置艺术",
-          "artist": "徐佳莹",
+          "name": "雨中雨 (Live)",
+          "artist": "黄子弘凡",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "锱铢人",
-          "artist": "徐佳莹",
+          "name": "不必恳求 (Live)",
+          "artist": "刘宇宁",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "遗失的灵魂",
-          "artist": "徐佳莹",
+          "name": "POSE",
+          "artist": "刘宇",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "饿醒的我们",
-          "artist": "徐佳莹",
+          "name": "左转灯 (1000 Times +1)",
+          "artist": "派伟俊/mac ova seas",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "软糖",
-          "artist": "徐佳莹",
+          "name": "纹身 (Live)",
+          "artist": "姚晓棠",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "下楼记",
-          "artist": "徐佳莹",
+          "name": "雨中雨 (Live)",
+          "artist": "喻言",
           "trend": "flat"
         }
       ]
@@ -281,56 +281,56 @@
       "songs": [
         {
           "rank": 1,
-          "name": "燕子",
-          "artist": "徐佳莹",
+          "name": "10000小时",
+          "artist": "TizzyT",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "声音的隐喻",
-          "artist": "徐佳莹",
+          "name": "一壶沸水 (Live)",
+          "artist": "薛之谦",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "乐园",
-          "artist": "沧桑Cang333/虎皮蛋/曲甲",
+          "name": "敷衍",
+          "artist": "TC",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "百年好合",
-          "artist": "徐佳莹",
+          "name": "99",
+          "artist": "TizzyT",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "纯友谊",
-          "artist": "徐佳莹",
+          "name": "学功夫练武术",
+          "artist": "概念黁",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Pale Moonlight",
-          "artist": "宋骏宇/S1ent",
+          "name": "譬如我 (枕头下发霉的梦)",
+          "artist": "洛天依Official/姜洄",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "装置艺术",
-          "artist": "徐佳莹",
+          "name": "现在 你才不幸福",
+          "artist": "张方钊/KenRobb",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "遗失的灵魂",
-          "artist": "徐佳莹",
+          "name": "Alegria (Deep House)",
+          "artist": "Black",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "二十几",
-          "artist": "L13",
+          "name": "座位",
+          "artist": "Mc光光/Rapeter",
           "trend": "flat"
         },
         {
@@ -349,20 +349,20 @@
       "songs": [
         {
           "rank": 1,
+          "name": "10000小时",
+          "artist": "TizzyT",
+          "trend": "flat"
+        },
+        {
+          "rank": 2,
           "name": "成全",
           "artist": "江辰",
           "trend": "flat"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "冬天又来临",
           "artist": "罗言",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
-          "name": "心动一半",
-          "artist": "Gareth.T",
           "trend": "flat"
         },
         {
@@ -373,20 +373,20 @@
         },
         {
           "rank": 5,
+          "name": "心动一半",
+          "artist": "Gareth.T",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
           "name": "25°C",
           "artist": "万妮达Vinida Weng",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "燕子",
-          "artist": "徐佳莹",
-          "trend": "flat"
-        },
-        {
           "rank": 7,
-          "name": "声音的隐喻",
-          "artist": "徐佳莹",
+          "name": "譬如我 (枕头下发霉的梦)",
+          "artist": "洛天依Official/姜洄",
           "trend": "flat"
         },
         {
@@ -403,8 +403,8 @@
         },
         {
           "rank": 10,
-          "name": "燃 (Live)",
-          "artist": "容祖儿",
+          "name": "Kiss My Soul (I want you kiss kiss)",
+          "artist": "Viik潘唯奇",
           "trend": "flat"
         }
       ]
@@ -423,20 +423,20 @@
         },
         {
           "rank": 2,
-          "name": "我不难过",
-          "artist": "孙燕姿",
+          "name": "99",
+          "artist": "TizzyT",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "两 难",
-          "artist": "加木",
+          "name": "如果呢",
+          "artist": "郑润泽",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "99",
-          "artist": "TizzyT",
+          "name": "我不难过",
+          "artist": "孙燕姿",
           "trend": "flat"
         },
         {
@@ -447,32 +447,32 @@
         },
         {
           "rank": 6,
-          "name": "九张机",
-          "artist": "叶炫清",
+          "name": "还是会想你",
+          "artist": "林达浪/h3R3",
           "trend": "flat"
         },
         {
           "rank": 7,
+          "name": "左转灯 (1000 Times +1)",
+          "artist": "派伟俊/mac ova seas",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "愿与愁",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 8,
-          "name": "降温",
-          "artist": "Zzh",
-          "trend": "flat"
-        },
-        {
           "rank": 9,
-          "name": "恋人",
-          "artist": "李荣浩",
+          "name": "罗生门（Follow）",
+          "artist": "梨冻紧/Wiz_H张子豪",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "茉茉",
-          "artist": "Nzwin 黄跃成",
+          "name": "time machine (feat. aren park)",
+          "artist": "mj apanay/aren park",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "李玉刚 - 再唱梅花谣",
+          "name": "刘宇宁 - 不必恳求 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "刘二狗 - 逆勇者",
+          "name": "周深 - 万物灵 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "王唯旖 - 侥心 (你不爱我)",
+          "name": "陈楚生、周传雄 - 他一定很爱你 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "戎大姨、痴情大叔 - 能不慌嘛 (慌啥子嘛回复合唱版)",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "金志文 - 小熊 (请你抱着我抱着我)",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 5,
+          "name": "薛之谦 - 一壶沸水 (Live)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 6,
-          "name": "KYRM - No Photo (Goodbye 韩语版)",
+          "name": "江辰 - 成全",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "听见菩提、一念禅音 - 没烦恼 (天大的事慢慢说)",
+          "name": "L4NE、Vex - Missing My Lover 2.0",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "李宗斌 - 如果有一天我不再等你",
+          "name": "毛不易、曾沛慈 - 好不容易 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "周言赫 - 很怪很怪",
+          "name": "半支烟 - 我动了不该动的心",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "荣荣 - 慌啥子嘛慌个毛线",
+          "name": "张婧 - 这样爱了",
           "artist": "",
           "trend": "flat"
         }
@@ -565,13 +565,13 @@
         },
         {
           "rank": 3,
-          "name": "周笙 - 陪你一起走天涯",
+          "name": "赵本山 - 慌啥子嘛",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "赵本山 - 慌啥子嘛",
+          "name": "金志文 - 小熊 (依然依然)",
           "artist": "",
           "trend": "flat"
         },
@@ -583,31 +583,31 @@
         },
         {
           "rank": 6,
-          "name": "日落烟醺 - 谁当好情人",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
           "name": "江辰 - 成全",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 7,
+          "name": "周笙 - 陪你一起走天涯",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
-          "name": "村口吴老二 - 慌啥子嘛",
+          "name": "林俊杰 - 一眼万年",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "孙燕姿 - 我不难过",
+          "name": "日落烟醺 - 谁当好情人",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "许嵩 - 天龙八部之宿敌",
+          "name": "孙燕姿 - 我不难过",
           "artist": "",
           "trend": "flat"
         }
@@ -689,61 +689,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "音乐收听站 - Ear Attack (耳光舞BGM)",
+          "name": "刘江 - 定风波",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "凍傷のエト、ナースロボ＿タイプＴ - きっとこれは悪い夢 (feat...",
+          "name": "刘江 - 人这一辈子啊",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "王慧丽、张晓芳 - 心碎",
+          "name": "一只雕 - 失约秋序",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "DJ JO4B、DJ 7 PABLO ZS、CACAU CHUU - BIG JAMAL (SPEED|Expli...",
+          "name": "S3RL、Sara - Trillium (feat. Sara) - Slowed",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "Runa、EIRIK、Alva - Vikings by Heart (feat. Alva)",
+          "name": "Diór、Samo、Safiter、Николаев Илья - Положение (位...",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "LongTran Final、La Mer、Fern Reed - you don’t need them (你...",
+          "name": "杨杭健 - 等忙完了回家陪爹娘",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "DJ羊尾 - 岁月不饶人 (尤其是不饶女人)",
+          "name": "豆汁Mix、DJ 7v - 你又在讲什么道理 (带感律动)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "UM、只是情绪交织 - 窒息痛感",
+          "name": "安儿陈 - 若是来生再相遇 (伤感女版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "西憂花 - 深海ディスタンス (深海距离)(self cover)",
+          "name": "大鹏 - 若你看见花开",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "柳知 - 这就是逍遥",
+          "name": "圆头耄耋猫 - 哈基米的夏天",
           "artist": "",
           "trend": "flat"
         }
@@ -752,34 +752,11 @@
   ],
   "cross": [
     {
-      "name": "声音的隐喻",
-      "artist": "徐佳莹",
+      "name": "一壶沸水 (Live)",
+      "artist": "薛之谦",
       "tags": [
         {
-          "label": "QQ音樂#6",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#2",
-          "c": "tag-green"
-        },
-        {
-          "label": "網易雲#7",
-          "c": "tag-green"
-        }
-      ],
-      "count": 4
-    },
-    {
-      "name": "一眼万年",
-      "artist": "林俊杰",
-      "tags": [
-        {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#4",
           "c": "tag-blue"
         },
         {
@@ -787,8 +764,8 @@
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#3",
-          "c": "tag-blue"
+          "label": "網易雲#2",
+          "c": "tag-green"
         }
       ],
       "count": 3
@@ -798,7 +775,7 @@
       "artist": "许嵩",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
@@ -825,18 +802,18 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#7",
+          "label": "網易雲#8",
           "c": "tag-green"
         }
       ],
       "count": 3
     },
     {
-      "name": "燕子",
-      "artist": "徐佳莹",
+      "name": "10000小时",
+      "artist": "TizzyT",
       "tags": [
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
@@ -844,48 +821,63 @@
           "c": "tag-green"
         },
         {
-          "label": "網易雲#6",
+          "label": "網易雲#1",
           "c": "tag-green"
         }
       ],
       "count": 3
+    },
+    {
+      "name": "人质宝贝",
+      "artist": "丁程鑫",
+      "tags": [
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "万物灵 (Live)",
+      "artist": "周深",
+      "tags": [
+        {
+          "label": "QQ音樂#2",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#2",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "不必恳求 (Live)",
+      "artist": "刘宇宁",
+      "tags": [
+        {
+          "label": "QQ音樂#5",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#6",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
     },
     {
       "name": "成全",
       "artist": "江辰",
       "tags": [
         {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#1",
-          "c": "tag-green"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
-      "artist": "EXO (엑소)",
-      "tags": [
-        {
           "label": "QQ音樂#9",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#10",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "我不难过",
-      "artist": "孙燕姿",
-      "tags": [
-        {
-          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
@@ -896,30 +888,30 @@
       "count": 2
     },
     {
-      "name": "Always Online",
-      "artist": "林俊杰",
-      "tags": [
-        {
-          "label": "QQ音樂#7",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#9",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "恋人",
-      "artist": "李荣浩",
+      "name": "POSE",
+      "artist": "刘宇",
       "tags": [
         {
           "label": "QQ音樂#10",
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#9",
+          "label": "QQ音樂#7",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "我不难过",
+      "artist": "孙燕姿",
+      "tags": [
+        {
+          "label": "QQ音樂#3",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#4",
           "c": "tag-green"
         }
       ],
