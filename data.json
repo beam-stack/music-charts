@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 16:16",
+  "updated": "2026-12-12 16:30",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -15,56 +15,56 @@
         },
         {
           "rank": 2,
-          "name": "다라리 (DARARI)",
-          "artist": "TREASURE (트레저)",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
           "name": "谢谢一辈子",
           "artist": "成龙",
           "trend": "flat"
         },
         {
-          "rank": 4,
-          "name": "好不容易 (Live)",
-          "artist": "毛不易/曾沛慈",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "你是我不该再想的姑娘 (思念想风一样之难解合唱版)",
-          "artist": "雪山阿木/沧桑小杰office",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "两个我",
-          "artist": "张月",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "name": "B.O.M.B",
           "artist": "TREASURE (트레저)",
           "trend": "flat"
         },
         {
+          "rank": 4,
+          "name": "다라리 (DARARI)",
+          "artist": "TREASURE (트레저)",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "两个我",
+          "artist": "张月",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "越界",
+          "artist": "刘凤瑶/曾一鸣/张玮/李琦",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "太阳",
+          "artist": "邱振哲 (Qiu Pika)",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
-          "name": "一眼万年",
-          "artist": "林俊杰",
+          "name": "你是我不该再想的姑娘 (思念想风一样之难解合唱版)",
+          "artist": "雪山阿木/沧桑小杰office",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "再唱梅花谣",
-          "artist": "李玉刚",
+          "name": "FOR YOU",
+          "artist": "Selfmadebabyosama",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "太阳",
-          "artist": "邱振哲 (Qiu Pika)",
+          "name": "一眼万年",
+          "artist": "林俊杰",
           "trend": "flat"
         }
       ]
@@ -95,26 +95,26 @@
         },
         {
           "rank": 4,
-          "name": "我不难过",
-          "artist": "李荣浩",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
           "artist": "BESTie (베스티)",
           "trend": "flat"
         },
         {
+          "rank": 5,
+          "name": "我不难过",
+          "artist": "李荣浩",
+          "trend": "flat"
+        },
+        {
           "rank": 6,
-          "name": "愿与愁",
-          "artist": "林俊杰",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
+          "name": "愿与愁",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "归铃",
-          "artist": "Tank吕建忠",
+          "name": "过渡期 (Piano)",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "后来的我们",
-          "artist": "A-Lin",
+          "name": "My Only Vice [From GTAVI: Original Score]",
+          "artist": "Justice/The Weeknd/Grand Theft Auto VI",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "倔强",
-          "artist": "刘雨昕",
+          "name": "这是折磨 (Live)",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "拥抱",
-          "artist": "窦靖童",
+          "name": "哭了 (Live)",
+          "artist": "刘耀文/孙盛希",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "太阳",
-          "artist": "邱振哲 (Qiu Pika)",
+          "name": "身份",
+          "artist": "何洁/苏醒AllenSu",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "入阵曲",
-          "artist": "告五人犬青",
+          "name": "新写的旧歌 (Live)",
+          "artist": "陈楚生",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "谢谢一辈子",
-          "artist": "成龙",
+          "name": "The Cure",
+          "artist": "Lady Gaga",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "Badi Badi",
-          "artist": "王俊凯",
+          "name": "一眼万年",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "疑疑疑",
-          "artist": "王俊凯",
+          "name": "始终年轻",
+          "artist": "Patti 蔡宥绮",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "B.O.M.B",
-          "artist": "TREASURE (트레저)",
+          "name": "这是一种折磨 (Live)",
+          "artist": "刘宇宁",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "シナモンロール",
-          "artist": "近藤達郎",
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "二十几",
-          "artist": "L13",
+          "name": "My Only Vice (feat. The Weeknd)",
+          "artist": "Justice/The Weeknd/Grand Theft Auto VI",
           "trend": "flat"
         },
         {
           "rank": 3,
+          "name": "Love You Till the End",
+          "artist": "PPF",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "时光留声机",
+          "artist": "Youzee Music",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
           "name": "幻恋",
           "artist": "极品贵女彐",
           "trend": "flat"
         },
         {
-          "rank": 4,
-          "name": "后来的我们",
-          "artist": "黄丽玲",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "落单恋人",
-          "artist": "冰城之子Moyu",
-          "trend": "flat"
-        },
-        {
           "rank": 6,
-          "name": "拥抱",
-          "artist": "窦靖童",
+          "name": "唉",
+          "artist": "张方钊",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "阿普的思念",
-          "artist": "诺米么Lodmemo/妞妞合唱团",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "伞",
           "artist": "江辰",
           "trend": "flat"
         },
         {
+          "rank": 8,
+          "name": "仓促",
+          "artist": "丞磊",
+          "trend": "flat"
+        },
+        {
           "rank": 9,
-          "name": "有你爱就明媚",
-          "artist": "Fozik佛子克",
+          "name": "古德寺的夏天没有蝉鸣",
+          "artist": "岁屿屿",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "谢谢一辈子",
-          "artist": "成龙",
+          "name": "粘人的小孩",
+          "artist": "Li-2c (李楚楚)",
           "trend": "flat"
         }
       ]
@@ -379,8 +379,8 @@
         },
         {
           "rank": 6,
-          "name": "小熊",
-          "artist": "金志文",
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
@@ -391,20 +391,20 @@
         },
         {
           "rank": 8,
-          "name": "好不容易 (live)",
-          "artist": "毛不易/曾沛慈",
+          "name": "慌啥子嘛",
+          "artist": "赵本山",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "二十几",
-          "artist": "L13",
+          "name": "譬如我 (枕头下发霉的梦)",
+          "artist": "洛天依Official/姜洄",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "Pale Moonlight",
-          "artist": "宋骏宇/S1ent",
+          "name": "好不容易 (live)",
+          "artist": "毛不易/曾沛慈",
           "trend": "flat"
         }
       ]
@@ -429,14 +429,14 @@
         },
         {
           "rank": 3,
-          "name": "忘不掉的你",
-          "artist": "h3R3",
+          "name": "两 难",
+          "artist": "加木",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "成全",
-          "artist": "江辰",
+          "name": "99",
+          "artist": "TizzyT",
           "trend": "flat"
         },
         {
@@ -447,32 +447,32 @@
         },
         {
           "rank": 6,
-          "name": "红",
-          "artist": "罗言",
+          "name": "罗生门（Follow）",
+          "artist": "梨冻紧/Wiz_H张子豪",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "99",
-          "artist": "TizzyT",
+          "name": "成全",
+          "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "两 难",
-          "artist": "加木",
+          "name": "伞",
+          "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "恋人",
-          "artist": "李荣浩",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "罗生门（Follow）",
-          "artist": "梨冻紧/Wiz_H张子豪",
+          "name": "恋人",
+          "artist": "李荣浩",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "bluesky - 对月饮一杯寂寥 (热门氛围版)",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 2,
-          "name": "胜屿 - 你说要我幸福",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
-          "name": "金志文 - 小熊 (依然依然)",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "白鹿 - 小小的",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "赖伟明 - 爱很短暂",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 2,
+          "name": "海来阿木 - 神鸟",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "bluesky - 对月饮一杯寂寥 (热门氛围版)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "禾一一 - 我们都挺好 (女版)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "孙一楠 - 过季",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 6,
-          "name": "刘洋 - 银河爱情故事",
+          "name": "金志文 - 小熊 (依然依然)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "朱俊卫、诗艺诺 - 余生陪你到老 (对唱版)",
+          "name": "李幸倪、张学友 - 日出时让街灯安睡",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "胜屿 - 根本你不懂得爱我",
+          "name": "大熊土豆、梅芳芳 - 北京的雪落不到广东 (对唱版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "阿野 - 风那么冷 (心那么空)",
+          "name": "林俊杰 - 一眼万年",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "张偲偲 - 深宵秋别",
+          "name": "人间客 - 大雪落满天",
           "artist": "",
           "trend": "flat"
         }
@@ -565,19 +565,19 @@
         },
         {
           "rank": 3,
-          "name": "李荣浩 - 我不难过",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
           "name": "小阿禾 - 戏外独白",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 4,
+          "name": "李荣浩 - 我不难过",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 5,
-          "name": "江三丰 - 再唱梅花谣",
+          "name": "林俊杰 - 一眼万年",
           "artist": "",
           "trend": "flat"
         },
@@ -589,25 +589,25 @@
         },
         {
           "rank": 7,
-          "name": "林俊杰 - 一眼万年",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "成龙 - 谢谢一辈子",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 8,
+          "name": "江三丰 - 再唱梅花谣",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 9,
-          "name": "阿野 - 风那么冷 (心那么空)",
+          "name": "孙燕姿 - 我不难过",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "浅浅微醺 - 窗外的泪光 (窗外照着我的月亮)",
+          "name": "赵本山 - 慌啥子嘛",
           "artist": "",
           "trend": "flat"
         }
@@ -695,37 +695,37 @@
         },
         {
           "rank": 2,
-          "name": "Fantasy Media - Hold Me One More, MaMa",
+          "name": "DJ祁运 - Turbo Slap (顶级DJ硬曲)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "胡益强 - 不能小看人",
+          "name": "燕双鹰 - 勿强求共情",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "S3RL、Sara - Trillium (feat. Sara) - Slowed",
+          "name": "青山君、楚山河 - 魔王护小曲 (DJ超燃版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "墨雨晨 - 我不是教主",
+          "name": "乐者 - 孤单寻梦",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "安扬、琳琳lin - 山茶花飞",
+          "name": "吴岱林 - 恋爱实况",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "花知音 - 佤族歌调",
+          "name": "阿美呀 - 我的眼泪你的罪",
           "artist": "",
           "trend": "flat"
         },
@@ -737,13 +737,13 @@
         },
         {
           "rank": 9,
-          "name": "小三金 - 底色",
+          "name": "墨雨晨 - 我不是教主",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "杨杭健 - 等忙完了回家陪爹娘",
+          "name": "FuGa pang - 鱼 (纯音乐2024)",
           "artist": "",
           "trend": "flat"
         }
@@ -764,7 +764,7 @@
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#4",
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
@@ -779,43 +779,43 @@
       "count": 5
     },
     {
-      "name": "谢谢一辈子",
-      "artist": "成龙",
+      "name": "一眼万年",
+      "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#10",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#10",
-          "c": "tag-green"
+          "label": "QQ音樂#8",
+          "c": "tag-blue"
         }
       ],
       "count": 4
     },
     {
-      "name": "一眼万年",
-      "artist": "林俊杰",
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
       "tags": [
         {
-          "label": "QQ音樂#8",
+          "label": "QQ音樂#6",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#1",
+          "label": "QQ音樂#4",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
+          "label": "網易雲#9",
+          "c": "tag-green"
         }
       ],
       "count": 3
@@ -825,7 +825,7 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#7",
           "c": "tag-blue"
         },
         {
@@ -840,45 +840,15 @@
       "count": 3
     },
     {
-      "name": "B.O.M.B",
-      "artist": "TREASURE (트레저)",
+      "name": "谢谢一辈子",
+      "artist": "成龙",
       "tags": [
         {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "太阳",
-      "artist": "邱振哲 (Qiu Pika)",
-      "tags": [
-        {
-          "label": "QQ音樂#10",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "天龙八部之宿敌",
-      "artist": "许嵩",
-      "tags": [
-        {
-          "label": "QQ音樂#7",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#4",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         }
       ],
@@ -893,38 +863,68 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#9",
+          "label": "網易雲#10",
           "c": "tag-green"
         }
       ],
       "count": 2
     },
     {
-      "name": "后来的我们",
-      "artist": "A-Lin",
+      "name": "过渡期",
+      "artist": "Top Barry/小宇-宋念宇",
       "tags": [
         {
-          "label": "QQ音樂#2",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#4",
+          "label": "網易雲#1",
           "c": "tag-green"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "拥抱",
-      "artist": "窦靖童",
-      "tags": [
-        {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
         },
         {
           "label": "網易雲#6",
           "c": "tag-green"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "伞",
+      "artist": "江辰",
+      "tags": [
+        {
+          "label": "網易雲#7",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#8",
+          "c": "tag-green"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "成全",
+      "artist": "江辰",
+      "tags": [
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#7",
+          "c": "tag-green"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "金志文 - 小熊 (依然依然)",
+      "artist": "",
+      "tags": [
+        {
+          "label": "酷狗#6",
+          "c": "tag-orange"
+        },
+        {
+          "label": "酷狗#1",
+          "c": "tag-orange"
         }
       ],
       "count": 2
