@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 14:40",
+  "updated": "2026-12-14 14:52",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -15,32 +15,32 @@
         },
         {
           "rank": 2,
-          "name": "这是折磨 (Live)",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
           "name": "谢谢一辈子",
           "artist": "成龙",
           "trend": "flat"
         },
         {
+          "rank": 3,
+          "name": "告诉我你的名字（Call Your Name）",
+          "artist": "拖鞋pd/DJ葡萄子/еяхат музыка",
+          "trend": "flat"
+        },
+        {
           "rank": 4,
-          "name": "太阳",
-          "artist": "邱振哲 (Qiu Pika)",
+          "name": "这是折磨 (Live)",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "这是一种折磨 (Live)",
-          "artist": "刘宇宁",
+          "name": "愿你找到答案",
+          "artist": "陈楚生",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "两个我",
-          "artist": "张月",
+          "name": "太阳",
+          "artist": "邱振哲 (Qiu Pika)",
           "trend": "flat"
         },
         {
@@ -51,20 +51,20 @@
         },
         {
           "rank": 8,
-          "name": "为什么你不在",
-          "artist": "半吨姐妹/兰一三",
+          "name": "SHEESH",
+          "artist": "BABYMONSTER (베이비몬스터)",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "奇怪我怎么就这样了 (Live)",
-          "artist": "刘宇宁",
+          "name": "抓住我",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "新写的旧歌 (Live)",
-          "artist": "陈楚生",
+          "name": "两个我",
+          "artist": "张月",
           "trend": "flat"
         }
       ]
@@ -213,44 +213,44 @@
       "songs": [
         {
           "rank": 1,
-          "name": "这是折磨 (Live)",
-          "artist": "周深",
+          "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artist": "BESTie (베스티)",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "这是一种折磨 (Live)",
-          "artist": "刘宇宁",
+          "name": "Boy In Luv (男子汉)",
+          "artist": "BTS (防弹少年团)",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "慌啥子嘛 (赵本山版)",
-          "artist": "赵本山",
+          "name": "愿你找到答案",
+          "artist": "陈楚生",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "哭了 (Live)",
-          "artist": "刘耀文/孙盛希",
+          "name": "一眼万年",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "奇怪我怎么就这样了 (Live)",
-          "artist": "刘宇宁",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
           "name": "白日梦醒",
           "artist": "陈小春",
           "trend": "flat"
         },
         {
+          "rank": 6,
+          "name": "红豆",
+          "artist": "王菲",
+          "trend": "flat"
+        },
+        {
           "rank": 7,
-          "name": "折磨 (Live)",
-          "artist": "容祖儿",
+          "name": "我还想她",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
@@ -267,8 +267,8 @@
         },
         {
           "rank": 10,
-          "name": "愿你找到答案",
-          "artist": "陈楚生",
+          "name": "伞",
+          "artist": "江辰",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "差点忘记（只有我是例外）",
-          "artist": "卡力老虎/Vansdaddy",
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "九分之三",
-          "artist": "Gobbi",
+          "name": "Jessica Alba",
+          "artist": "CashTrippy/WizTheMC",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "九张机",
-          "artist": "叶炫清",
+          "name": "乐园",
+          "artist": "沧桑Cang333/虎皮蛋/曲甲",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "反派",
-          "artist": "江辰",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "学功夫练武术",
-          "artist": "概念黁",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "有你爱就明媚",
-          "artist": "Fozik佛子克",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
-          "name": "Text Luv",
-          "artist": "CashTrippy/koakuma",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "伞",
           "artist": "江辰",
           "trend": "flat"
         },
         {
+          "rank": 5,
+          "name": "主 动",
+          "artist": "加木",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "Ash Emir（G House）",
+          "artist": "G Anderson",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "把烦恼带走",
+          "artist": "ZT",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "反派",
+          "artist": "江辰",
+          "trend": "flat"
+        },
+        {
           "rank": 9,
-          "name": "譬如我 (枕头下发霉的梦)",
-          "artist": "洛天依Official/姜洄",
+          "name": "我还想她",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "我还想她",
-          "artist": "林俊杰",
+          "name": "Forget",
+          "artist": "FinalSay",
           "trend": "flat"
         }
       ]
@@ -355,8 +355,8 @@
         },
         {
           "rank": 2,
-          "name": "差点忘记（只有我是例外）",
-          "artist": "卡力老虎/Vansdaddy",
+          "name": "我不难过",
+          "artist": "李荣浩",
           "trend": "flat"
         },
         {
@@ -367,8 +367,8 @@
         },
         {
           "rank": 4,
-          "name": "我不难过",
-          "artist": "李荣浩",
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
@@ -385,26 +385,26 @@
         },
         {
           "rank": 7,
-          "name": "譬如我 (枕头下发霉的梦)",
-          "artist": "洛天依Official/姜洄",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "慌啥子嘛",
           "artist": "赵本山",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "心动一半",
           "artist": "Gareth.T",
           "trend": "flat"
         },
         {
+          "rank": 9,
+          "name": "差点忘记",
+          "artist": "卡力老虎/Vansdaddy",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "过渡期",
-          "artist": "Top Barry/小宇-宋念宇",
+          "name": "Pale Moonlight",
+          "artist": "宋骏宇/S1ent",
           "trend": "flat"
         }
       ]
@@ -417,8 +417,8 @@
       "songs": [
         {
           "rank": 1,
-          "name": "海屿你",
-          "artist": "马也_Crabbit",
+          "name": "两 难",
+          "artist": "加木",
           "trend": "flat"
         },
         {
@@ -429,8 +429,8 @@
         },
         {
           "rank": 3,
-          "name": "两 难",
-          "artist": "加木",
+          "name": "海屿你",
+          "artist": "马也_Crabbit",
           "trend": "flat"
         },
         {
@@ -447,20 +447,20 @@
         },
         {
           "rank": 6,
-          "name": "还是会想你",
-          "artist": "林达浪/h3R3",
+          "name": "如果呢",
+          "artist": "郑润泽",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
+          "name": "伞",
+          "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "伞",
-          "artist": "江辰",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         },
         {
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "陈小春 - 白日梦醒",
+          "name": "何洁、苏醒AllenSu - 身份",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "刘宇宁 - 这是一种折磨 (Live)",
+          "name": "语音骡子 - 一身淤泥不认输",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "刘宇宁 - 奇怪我怎么就这样了 (Live)",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "周深 - 这是折磨 (Live)",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "李富川 - 绝唱",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
           "name": "洛天依、姜洄 - 譬如我 (枕头下发霉的梦)",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 4,
+          "name": "半吨姐妹、兰一三 - 为什么你不在",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "李赢潇 - 就让我送一送你 (独看天上月)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "白允y - 来不及相拥",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 7,
-          "name": "海来阿木 - 锁 (Live)",
+          "name": "赵赵呀 - 不再珍惜不再爱你",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "毛不易、欧阳娜娜 - 致姗姗来迟的你 (Live)",
+          "name": "刘宇宁 - 这是一种折磨 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "陈楚生 - 新写的旧歌 (Live)",
+          "name": "柳仲卿 - 休书泪",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "半吨姐妹、兰一三 - 为什么你不在",
+          "name": "陈楚生 - 愿你找到答案",
           "artist": "",
           "trend": "flat"
         }
@@ -571,13 +571,13 @@
         },
         {
           "rank": 4,
-          "name": "小阿禾 - 戏外独白",
+          "name": "成龙 - 谢谢一辈子",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "成龙 - 谢谢一辈子",
+          "name": "小阿禾 - 戏外独白",
           "artist": "",
           "trend": "flat"
         },
@@ -589,7 +589,7 @@
         },
         {
           "rank": 7,
-          "name": "李荣浩 - 我不难过",
+          "name": "禾一一 - 我们都挺好 (女版)",
           "artist": "",
           "trend": "flat"
         },
@@ -601,13 +601,13 @@
         },
         {
           "rank": 9,
-          "name": "江三丰 - 再唱梅花谣",
+          "name": "林俊杰 - 我还想她",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "禾一一 - 我们都挺好 (女版)",
+          "name": "李荣浩 - 我不难过",
           "artist": "",
           "trend": "flat"
         }
@@ -689,61 +689,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "鼓点碎碎冰、誓言y - Gasoline Deep (硬曲)",
+          "name": "正司民 - 有人用一滴泪会红颜祸水 (氛围女声版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "巴啦啦DJ澜 - MANDALA (SUPER FUNK)",
+          "name": "橙汁remix - Left Alone (Deep高燃)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "流行前线、艺术队长 - MANDALA (SUPER FUNK)",
+          "name": "DJ总裁 - MIOGH (哈撒哈撒哈哈撒)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "MZ小龙、张晓芳 - 别念我心",
+          "name": "DJ钢镚 - 我愿提笔画天下",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "吴岱林 - 恋爱实况",
+          "name": "马健涛 - 一生值得",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Piccolo Coro Dell&#039;Antoniano - 天下一家",
+          "name": "乐者 - 孤单寻梦",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "花知音 - 佤族歌调",
+          "name": "自由派对 - 眼睛会说话",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "杨杭健 - 等忙完了回家陪爹娘",
+          "name": "流行前线、艺术队长 - MANDALA (SUPER FUNK)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "铜人宝哥 - 念到不能再念",
+          "name": "巴啦啦DJ澜 - MANDALA (SUPER FUNK)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "琅琅苗语 - lam tias tso siab tseem mob",
+          "name": "FuGa pang - 鱼 (纯音乐2024)",
           "artist": "",
           "trend": "flat"
         }
@@ -764,7 +764,7 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#4",
+          "label": "網易雲#2",
           "c": "tag-green"
         },
         {
@@ -773,6 +773,25 @@
         }
       ],
       "count": 4
+    },
+    {
+      "name": "一眼万年",
+      "artist": "林俊杰",
+      "tags": [
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#4",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 3
     },
     {
       "name": "天龙八部之宿敌",
@@ -787,7 +806,26 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#7",
+          "label": "網易雲#8",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "我还想她",
+      "artist": "林俊杰",
+      "tags": [
+        {
+          "label": "QQ音樂#6",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#7",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#9",
           "c": "tag-green"
         }
       ],
@@ -813,26 +851,45 @@
       "count": 3
     },
     {
-      "name": "这是折磨 (Live)",
-      "artist": "周深",
+      "name": "伞",
+      "artist": "江辰",
       "tags": [
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#10",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
+          "label": "網易雲#4",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#7",
+          "c": "tag-green"
         }
       ],
-      "count": 2
+      "count": 3
     },
     {
       "name": "谢谢一辈子",
       "artist": "成龙",
       "tags": [
         {
+          "label": "QQ音樂#2",
+          "c": "tag-blue"
+        },
+        {
           "label": "QQ音樂#3",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "愿你找到答案",
+      "artist": "陈楚生",
+      "tags": [
+        {
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
@@ -847,26 +904,11 @@
       "artist": "邱振哲 (Qiu Pika)",
       "tags": [
         {
-          "label": "QQ音樂#4",
+          "label": "QQ音樂#6",
           "c": "tag-blue"
         },
         {
           "label": "QQ音樂#10",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "这是一种折磨 (Live)",
-      "artist": "刘宇宁",
-      "tags": [
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#2",
           "c": "tag-blue"
         }
       ],
@@ -882,36 +924,6 @@
         },
         {
           "label": "QQ音樂#8",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "奇怪我怎么就这样了 (Live)",
-      "artist": "刘宇宁",
-      "tags": [
-        {
-          "label": "QQ音樂#9",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "一眼万年",
-      "artist": "林俊杰",
-      "tags": [
-        {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#1",
           "c": "tag-blue"
         }
       ],
