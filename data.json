@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 07:22",
+  "updated": "2026-12-23 05:44",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -15,56 +15,56 @@
         },
         {
           "rank": 2,
+          "name": "Stay With Me Beat",
+          "artist": "Eddie Chen",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "Falling",
+          "artist": "鹭卓",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "如果有一天我不再等你 (李宗斌)",
+          "artist": "李宗斌",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "凡人歌",
+          "artist": "Yamy郭颖",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "下一场雪",
+          "artist": "李昊",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "等不到那场婚礼",
+          "artist": "黑豆ado",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "桷风柔 (Live)",
           "artist": "刘宇宁",
           "trend": "flat"
         },
         {
-          "rank": 3,
-          "name": "白日梦醒",
-          "artist": "陈小春",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "慢半拍 (Live)",
-          "artist": "侯明昊",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "尘埃",
-          "artist": "王菲",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
+          "rank": 9,
           "name": "我还想她",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 7,
+          "rank": 10,
           "name": "失落沙洲 (Live)",
           "artist": "陈楚生/胡海泉",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
-          "name": "有灵",
-          "artist": "郁可唯",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
-          "name": "错付的深情 (李宗斌&一凡)",
-          "artist": "李宗斌/一凡",
-          "trend": "flat"
-        },
-        {
-          "rank": 10,
-          "name": "下一场雪",
-          "artist": "李昊",
           "trend": "flat"
         }
       ]
@@ -77,13 +77,13 @@
       "songs": [
         {
           "rank": 1,
-          "name": "一眼万年",
-          "artist": "林俊杰",
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "我还想她",
+          "name": "一眼万年",
           "artist": "林俊杰",
           "trend": "flat"
         },
@@ -101,38 +101,38 @@
         },
         {
           "rank": 5,
-          "name": "愿与愁",
+          "name": "我还想她",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
           "name": "谢谢一辈子",
           "artist": "成龙",
           "trend": "flat"
         },
         {
+          "rank": 7,
+          "name": "白日梦醒",
+          "artist": "陈小春",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
-          "name": "葡萄成熟时",
-          "artist": "陈奕迅",
+          "name": "愿与愁",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "我好像在哪见过你",
-          "artist": "薛之谦",
+          "name": "白日梦醒",
+          "artist": "周太初",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "白日梦醒",
-          "artist": "周太初",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "过活",
-          "artist": "单依纯",
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
           "trend": "flat"
         },
         {
           "rank": 2,
+          "name": "Falling",
+          "artist": "鹭卓",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
           "name": "独白",
           "artist": "单依纯",
           "trend": "flat"
         },
         {
-          "rank": 3,
-          "name": "烈",
-          "artist": "单依纯",
-          "trend": "flat"
-        },
-        {
           "rank": 4,
-          "name": "本来就不可能",
+          "name": "过活",
           "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 5,
+          "name": "一曲微茫",
+          "artist": "郁可唯",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
           "name": "白日梦醒",
           "artist": "陈小春",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "下一场雪",
-          "artist": "李昊",
-          "trend": "flat"
-        },
-        {
           "rank": 7,
-          "name": "纤维",
+          "name": "本来就不可能",
           "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "有灵",
-          "artist": "郁可唯",
+          "name": "烈",
+          "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "多少的光阴 + 珠玉",
-          "artist": "单依纯",
+          "name": "主角",
+          "artist": "王菲",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "七彩光",
-          "artist": "单依纯",
+          "name": "大梦归",
+          "artist": "周深",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "年上男",
-          "artist": "迪诺哥",
+          "name": "落单恋人",
+          "artist": "冰城之子Moyu",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "天才少年",
-          "artist": "迪诺哥",
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "卓威 600",
-          "artist": "迪诺哥",
+          "name": "现在 你才不幸福",
+          "artist": "张方钊/KenRobb",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "泣",
-          "artist": "SASIOVERLXRD",
+          "name": "过活",
+          "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "梭梭子",
-          "artist": "迪诺哥",
+          "name": "Love You Till the End",
+          "artist": "PPF",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "拿不起放不下",
-          "artist": "迪诺哥",
+          "name": "独白",
+          "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "回家",
-          "artist": "迪诺哥",
+          "name": "你抱着我掉眼泪",
+          "artist": "极品贵公子/1CEKary艾斯凯瑞",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "空中巴士",
-          "artist": "迪诺哥",
+          "name": "기립 (GiiiRIP)",
+          "artist": "BIGBANG",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "祝你戒不掉我",
-          "artist": "Y55",
+          "name": "烈",
+          "artist": "单依纯",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "入阵曲",
-          "artist": "告五人犬青",
+          "name": "本来就不可能",
+          "artist": "单依纯",
           "trend": "flat"
         }
       ]
@@ -349,8 +349,8 @@
       "songs": [
         {
           "rank": 1,
-          "name": "成全",
-          "artist": "江辰",
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
           "trend": "flat"
         },
         {
@@ -367,44 +367,44 @@
         },
         {
           "rank": 4,
-          "name": "过渡期",
-          "artist": "Top Barry/小宇-宋念宇",
+          "name": "落单恋人",
+          "artist": "冰城之子Moyu",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "心动一半",
-          "artist": "Gareth.T",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
           "name": "25°C",
           "artist": "万妮达Vinida Weng",
           "trend": "flat"
         },
         {
-          "rank": 7,
-          "name": "把烦恼带走",
-          "artist": "ZT",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "name": "白日梦醒",
           "artist": "周太初",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "name": "心动一半",
+          "artist": "Gareth.T",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "10000小时",
           "artist": "TizzyT",
           "trend": "flat"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "幻恋",
           "artist": "极品贵女彐",
+          "trend": "flat"
+        },
+        {
+          "rank": 10,
+          "name": "失控",
+          "artist": "井迪",
           "trend": "flat"
         }
       ]
@@ -429,38 +429,38 @@
         },
         {
           "rank": 3,
-          "name": "还是会想你",
-          "artist": "林达浪/h3R3",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
           "name": "海屿你",
           "artist": "马也_Crabbit",
           "trend": "flat"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "成全",
           "artist": "江辰",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "遐想",
-          "artist": "郑润泽",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "name": "愿与愁",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "name": "如果呢",
+          "artist": "郑润泽",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
           "name": "我不难过",
           "artist": "孙燕姿",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
           "trend": "flat"
         },
         {
@@ -471,8 +471,8 @@
         },
         {
           "rank": 10,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
+          "name": "恋人",
+          "artist": "李荣浩",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "白允y - 来不及相拥",
+          "name": "伍十六、江砚歌 - 太阳当空照 (童谣后朋克版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "白允y - 在深秋 (她一定比我成熟)",
+          "name": "刘宇宁 - 桷风柔 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "孙一楠 - 如果爱是场游戏",
+          "name": "单依纯 - 光波",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "白允y - 孤单明信片",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "蛮蛮也西子 - 想走还是想留",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "白允y - 从你的全世界路过",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
           "name": "黑豆ado - 等不到那场婚礼",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 5,
+          "name": "蛮蛮也西子 - 缘分让你我擦肩",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "吴琳Lin - 你忘了我吧",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "全幺九 - 择良人",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
-          "name": "夏婉安、杨栋梁 - 葬爱",
+          "name": "李宇春 - 久久",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "尹昔眠 - 所见即所得",
+          "name": "阿宝 - 人生没有白走的路",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "白允y - 等雨停",
+          "name": "单依纯 - 另一种答案",
           "artist": "",
           "trend": "flat"
         }
@@ -559,55 +559,55 @@
         },
         {
           "rank": 2,
-          "name": "周太初 - 白日梦醒",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 3,
-          "name": "林俊杰 - 一眼万年",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "江辰 - 伞",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "陈小春 - 白日梦醒",
           "artist": "",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "成龙 - 谢谢一辈子",
+          "rank": 3,
+          "name": "周太初 - 白日梦醒",
           "artist": "",
           "trend": "flat"
         },
         {
-          "rank": 7,
-          "name": "江辰 - 成全",
+          "rank": 4,
+          "name": "林俊杰 - 一眼万年",
           "artist": "",
           "trend": "flat"
         },
         {
-          "rank": 8,
-          "name": "林俊杰 - 我还想她",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
+          "rank": 5,
           "name": "陈奕迅 - 葡萄成熟时",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 6,
+          "name": "张太保 - 借漫天的雪",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "江辰 - 伞",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "成龙 - 谢谢一辈子",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "江辰 - 成全",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "人间客 - 大雪落满天",
+          "name": "林俊杰 - 我还想她",
           "artist": "",
           "trend": "flat"
         }
@@ -707,43 +707,43 @@
         },
         {
           "rank": 4,
-          "name": "小阿青 - 人生除了生死其他都是擦伤",
+          "name": "艺佳人 - 失信的承诺绝情的你",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "胡益强 - 心向党旗",
+          "name": "C7tt、芝士奶芙 - Flower Dance (氛围版DJ)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "不务正业林同学 - 女人要明白",
+          "name": "DJ楠楠、包不理 - Kissy Kissy (经典回忆）(BASS顶级重低音)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "灿哥 - 一呼嗨儿那呼嗨儿",
+          "name": "JCX零零、萌冷冷 - Call yourname slap (混音旋律)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "侯天乐 - 天下无双",
+          "name": "kryvyn - 快乐的一只小青蛙 (Radio Edit)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "1 Siab - Yuav Ua Cas Hais (要怎么说)(Remix)",
+          "name": "DJ RT1 - jumpstyle (2)(Explicit)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "OPAXEO - Cry for me (faet.OPAXEO)",
+          "name": "Oscar Anton - Monde Nouveau",
           "artist": "",
           "trend": "flat"
         }
@@ -752,23 +752,50 @@
   ],
   "cross": [
     {
+      "name": "葡萄成熟时",
+      "artist": "陈奕迅",
+      "tags": [
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#1",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#2",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#8",
+          "c": "tag-green"
+        }
+      ],
+      "count": 5
+    },
+    {
       "name": "白日梦醒",
       "artist": "陈小春",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#7",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
+          "label": "QQ音樂#9",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#6",
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#8",
+          "label": "網易雲#6",
           "c": "tag-green"
         }
       ],
@@ -779,11 +806,11 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#9",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
@@ -806,7 +833,7 @@
           "c": "tag-green"
         },
         {
-          "label": "網易雲#8",
+          "label": "網易雲#7",
           "c": "tag-green"
         }
       ],
@@ -817,7 +844,7 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
@@ -825,71 +852,22 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#7",
+          "label": "網易雲#5",
           "c": "tag-green"
         }
       ],
       "count": 3
     },
     {
-      "name": "天龙八部之宿敌",
-      "artist": "许嵩",
+      "name": "Falling",
+      "artist": "鹭卓",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#7",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#10",
-          "c": "tag-green"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "葡萄成熟时",
-      "artist": "陈奕迅",
-      "tags": [
-        {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#8",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "有灵",
-      "artist": "郁可唯",
-      "tags": [
-        {
-          "label": "QQ音樂#8",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#8",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "下一场雪",
-      "artist": "李昊",
-      "tags": [
-        {
-          "label": "QQ音樂#10",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         }
       ],
@@ -900,7 +878,7 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#1",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
@@ -911,16 +889,46 @@
       "count": 2
     },
     {
-      "name": "我好像在哪见过你",
-      "artist": "薛之谦",
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "tags": [
+        {
+          "label": "QQ音樂#10",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#7",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "恋人",
+      "artist": "李荣浩",
       "tags": [
         {
           "label": "QQ音樂#9",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
+          "label": "網易雲#10",
+          "c": "tag-green"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "独白",
+      "artist": "单依纯",
+      "tags": [
+        {
+          "label": "QQ音樂#3",
           "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#6",
+          "c": "tag-green"
         }
       ],
       "count": 2
