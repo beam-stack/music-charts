@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 04:34",
+  "updated": "2026-12-28 05:11",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -9,62 +9,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "圣诞结",
-          "artist": "陈奕迅",
+          "name": "Edge of the Knife",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "葡萄成熟时",
-          "artist": "陈奕迅",
+          "name": "失心 (Heartbreak)",
+          "artist": "张真源",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "陪我爱到圣诞节后",
-          "artist": "TF_ING张子墨",
+          "name": "慢性病 (Live)",
+          "artist": "周深/薛之谦",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "All I Want For Christmas Is You",
-          "artist": "Mariah Carey",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "等不到那场婚礼",
-          "artist": "黑豆ado",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "白日梦醒",
-          "artist": "陈小春",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
           "name": "Enough",
           "artist": "周深",
           "trend": "flat"
         },
         {
-          "rank": 8,
-          "name": "Santa Tell Me",
-          "artist": "Ariana Grande",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
-          "name": "Lonely Christmas",
+          "rank": 5,
+          "name": "圣诞结",
           "artist": "陈奕迅",
           "trend": "flat"
         },
         {
+          "rank": 6,
+          "name": "陪我爱到圣诞节后",
+          "artist": "TF_ING张子墨",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "放开你的假温柔 (Live)",
+          "artist": "刘宇宁",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "模特",
+          "artist": "李荣浩",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "Last Christmas",
-          "artist": "Taylor Swift",
+          "name": "自夸 (Live)",
+          "artist": "周深",
           "trend": "flat"
         }
       ]
@@ -77,32 +77,32 @@
       "songs": [
         {
           "rank": 1,
-          "name": "圣诞结",
-          "artist": "陈奕迅",
+          "name": "Edge of the Knife",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 2,
+          "name": "失心 (Heartbreak)",
+          "artist": "张真源",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "慢性病 (Live)",
+          "artist": "周深/薛之谦",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
           "name": "一眼万年",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 3,
-          "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-          "artist": "BESTie (베스티)",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "葡萄成熟时",
-          "artist": "陈奕迅",
-          "trend": "flat"
-        },
-        {
           "rank": 5,
-          "name": "白日梦醒",
-          "artist": "陈小春",
+          "name": "愿与愁",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
@@ -113,8 +113,8 @@
         },
         {
           "rank": 7,
-          "name": "愿与愁",
-          "artist": "林俊杰",
+          "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artist": "BESTie (베스티)",
           "trend": "flat"
         },
         {
@@ -131,8 +131,8 @@
         },
         {
           "rank": 10,
-          "name": "All I Want For Christmas Is You",
-          "artist": "Mariah Carey",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "陪我爱到圣诞节后",
-          "artist": "TF_ING张子墨",
+          "name": "Edge of the Knife",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "圣诞结",
-          "artist": "陈奕迅",
+          "name": "失心 (Heartbreak)",
+          "artist": "张真源",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "Lonely Christmas",
-          "artist": "陈奕迅",
+          "name": "慢性病 (Live)",
+          "artist": "周深/薛之谦",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "笨拙的冬",
-          "artist": "沙一汀EL/周翊然",
+          "name": "婚书烬 (Live)",
+          "artist": "喻言/薛之谦",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "All I Want For Christmas Is You",
-          "artist": "Mariah Carey",
+          "name": "自夸 (Live)",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Last Christmas",
-          "artist": "Taylor Swift",
+          "name": "放开你的假温柔 (Live)",
+          "artist": "刘宇宁",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "圣诞星 (feat. 杨瑞代)",
-          "artist": "周杰伦",
+          "name": "Enough",
+          "artist": "周深",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "Santa Tell Me",
-          "artist": "Ariana Grande",
+          "name": "江南",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "Christmas List",
-          "artist": "Anson Seabra",
+          "name": "生",
+          "artist": "许飞",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "爱情废柴",
-          "artist": "周杰伦",
+          "name": "天份",
+          "artist": "薛之谦",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "笨拙的冬",
-          "artist": "沙一汀EL/周翊然",
+          "name": "因为你还喜欢",
+          "artist": "知晏",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "圣诞结",
-          "artist": "陈奕迅",
+          "name": "生命里未发生的幸福",
+          "artist": "Hea2t",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "当此刻听见你我",
-          "artist": "知晏/Zenn白景",
+          "name": "戒断",
+          "artist": "森光",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "时光留声机",
-          "artist": "Youzee Music",
+          "name": "两 难",
+          "artist": "加木",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "小白",
-          "artist": "郑润泽/罗言",
+          "name": "杰作",
+          "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "失控",
-          "artist": "井迪",
+          "name": "围城",
+          "artist": "姜云升/张雪飞/Lil.Fred",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "鸟群散场了",
-          "artist": "Nothing",
+          "name": "一封寄给喜欢的信",
+          "artist": "知晏",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "All I Want for Christmas Is You",
-          "artist": "Mariah Carey",
+          "name": "失心(Heartbreak)",
+          "artist": "张真源",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "Lonely Christmas",
-          "artist": "陈奕迅",
+          "name": "遐想",
+          "artist": "郑润泽",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "Christmas List",
-          "artist": "Anson Seabra",
+          "name": "伞",
+          "artist": "江辰",
           "trend": "flat"
         }
       ]
@@ -349,62 +349,62 @@
       "songs": [
         {
           "rank": 1,
+          "name": "因为你还喜欢",
+          "artist": "知晏",
+          "trend": "flat"
+        },
+        {
+          "rank": 2,
           "name": "笨拙的冬",
           "artist": "沙一汀EL/周翊然",
           "trend": "flat"
         },
         {
-          "rank": 2,
-          "name": "失控",
-          "artist": "井迪",
-          "trend": "flat"
-        },
-        {
           "rank": 3,
-          "name": "过渡期",
-          "artist": "Top Barry/小宇-宋念宇",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
           "name": "年上男",
           "artist": "迪诺哥",
           "trend": "flat"
         },
         {
+          "rank": 4,
+          "name": "过渡期",
+          "artist": "Top Barry/小宇-宋念宇",
+          "trend": "flat"
+        },
+        {
           "rank": 5,
+          "name": "失控",
+          "artist": "井迪",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
           "name": "我不难过",
           "artist": "李荣浩",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "农民与土地",
-          "artist": "薛之谦",
-          "trend": "flat"
-        },
-        {
           "rank": 7,
-          "name": "25°C",
-          "artist": "万妮达Vinida Weng",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "心动一半",
           "artist": "Gareth.T",
           "trend": "flat"
         },
         {
+          "rank": 8,
+          "name": "农民与土地",
+          "artist": "薛之谦",
+          "trend": "flat"
+        },
+        {
           "rank": 9,
-          "name": "鸟群散场了",
-          "artist": "Nothing",
+          "name": "25°C",
+          "artist": "万妮达Vinida Weng",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "幻恋",
-          "artist": "极品贵女彐",
+          "name": "冬叶",
+          "artist": "刘思鉴",
           "trend": "flat"
         }
       ]
@@ -417,14 +417,14 @@
       "songs": [
         {
           "rank": 1,
-          "name": "两 难",
-          "artist": "加木",
+          "name": "因为你还喜欢",
+          "artist": "知晏",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "伞",
-          "artist": "江辰",
+          "name": "两 难",
+          "artist": "加木",
           "trend": "flat"
         },
         {
@@ -435,44 +435,44 @@
         },
         {
           "rank": 4,
-          "name": "成全",
+          "name": "伞",
           "artist": "江辰",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "海屿你",
-          "artist": "马也_Crabbit",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "如果呢",
-          "artist": "郑润泽",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
           "name": "愿与愁",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
+          "rank": 6,
+          "name": "生命里未发生的幸福",
+          "artist": "Hea2t",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "成全",
+          "artist": "江辰",
+          "trend": "flat"
+        },
+        {
           "rank": 8,
+          "name": "海屿你",
+          "artist": "马也_Crabbit",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
           "name": "99",
           "artist": "TizzyT",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "我不难过",
           "artist": "孙燕姿",
-          "trend": "flat"
-        },
-        {
-          "rank": 10,
-          "name": "All I Want for Christmas Is You",
-          "artist": "Mariah Carey",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "李火火 - 只为见你一面",
+          "name": "刘宇宁 - 放开你的假温柔 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "曾至锋 - 谁",
+          "name": "周深、薛之谦 - 慢性病 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "KKK - Span",
+          "name": "田妤 - 偏偏在错的时间相遇",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "刘若英 - 后来",
+          "name": "欧阳朵 - 告别",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "顾小清 - 期待都值得等候 (氛围版)",
+          "name": "烟嗓超哥 - 只剩遗憾陪我过冬",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "格温 - Funny Rose",
+          "name": "田妤 - 只剩遗憾陪我过冬",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "莫艳琳 - 爱一点",
+          "name": "弋川、陈奕楠 - 就这样甘心吗",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "黄霄雲 - 不要走",
+          "name": "张偲偲 - 深宵秋别",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "林志炫 - 没离开过 (Live)",
+          "name": "喻言、薛之谦 - 婚书烬 (Live)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "梁静茹 - 可惜不是你",
+          "name": "Nicholas Witt - Heavier",
           "artist": "",
           "trend": "flat"
         }
@@ -583,7 +583,7 @@
         },
         {
           "rank": 6,
-          "name": "陈奕迅 - 圣诞结",
+          "name": "李火火 - 只为见你一面",
           "artist": "",
           "trend": "flat"
         },
@@ -595,19 +595,19 @@
         },
         {
           "rank": 8,
-          "name": "林俊杰 - 一眼万年",
+          "name": "陈奕迅 - 圣诞结",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "陈奕迅 - Lonely Christmas",
+          "name": "许小青、郭野大叔 - 天菩萨",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "江辰 - 伞",
+          "name": "林俊杰 - 一眼万年",
           "artist": "",
           "trend": "flat"
         }
@@ -695,55 +695,55 @@
         },
         {
           "rank": 2,
-          "name": "404BPM、AGX4 - 偏生狂花向浔阳 (原声旋律)",
+          "name": "爱唱歌的母脑斧 - 寂静的禾木",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "玉超云、大度 - 渔火归舟",
+          "name": "小关（小关五花肉） - 咱们东北人儿",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "乌兰吉雅 - 东北人心暖八方",
+          "name": "索漫 - 机甲交响曲",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "佳艺 - 渔火归舟",
+          "name": "C7tt、芝士奶芙 - Flower Dance (氛围版DJ)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Atlxs、MXZI、Itamar MC - MONTAGEM LADRAO (Explicit)",
+          "name": "DJ莹儿 - Колыбельная (摇篮曲)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "初生 - 超级棒棒糖 (戴上耳机 感觉至上)",
+          "name": "Neptunica、Besomorph、Hedara - Oblivion",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "OPAXEO - Cry for me (faet.OPAXEO)",
+          "name": "何岩 - 心里下了一场雪",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "格雷西西西 - 阴阳怨",
+          "name": "余火火 - 你什么都不懂",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "赵奕欢 - 回不去的过去",
+          "name": "初生 - 超级棒棒糖 (戴上耳机 感觉至上)",
           "artist": "",
           "trend": "flat"
         }
@@ -752,8 +752,8 @@
   ],
   "cross": [
     {
-      "name": "圣诞结",
-      "artist": "陈奕迅",
+      "name": "Edge of the Knife",
+      "artist": "周深",
       "tags": [
         {
           "label": "QQ音樂#1",
@@ -761,29 +761,6 @@
         },
         {
           "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#2",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#2",
-          "c": "tag-green"
-        }
-      ],
-      "count": 4
-    },
-    {
-      "name": "葡萄成熟时",
-      "artist": "陈奕迅",
-      "tags": [
-        {
-          "label": "QQ音樂#2",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#4",
           "c": "tag-blue"
         },
         {
@@ -794,30 +771,30 @@
       "count": 3
     },
     {
-      "name": "All I Want For Christmas Is You",
-      "artist": "Mariah Carey",
+      "name": "失心 (Heartbreak)",
+      "artist": "张真源",
       "tags": [
         {
-          "label": "QQ音樂#4",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         }
       ],
       "count": 3
     },
     {
-      "name": "Lonely Christmas",
-      "artist": "陈奕迅",
+      "name": "慢性病 (Live)",
+      "artist": "周深/薛之谦",
       "tags": [
         {
-          "label": "QQ音樂#9",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
@@ -825,7 +802,26 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#9",
+          "label": "QQ音樂#3",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "愿与愁",
+      "artist": "林俊杰",
+      "tags": [
+        {
+          "label": "QQ音樂#5",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#6",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#5",
           "c": "tag-green"
         }
       ],
@@ -840,19 +836,53 @@
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#5",
+          "label": "網易雲#6",
           "c": "tag-green"
         },
         {
-          "label": "網易雲#9",
+          "label": "網易雲#10",
           "c": "tag-green"
         }
       ],
       "count": 3
     },
     {
-      "name": "愿与愁",
-      "artist": "林俊杰",
+      "name": "因为你还喜欢",
+      "artist": "知晏",
+      "tags": [
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "name": "Enough",
+      "artist": "周深",
+      "tags": [
+        {
+          "label": "QQ音樂#4",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#7",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "放开你的假温柔 (Live)",
+      "artist": "刘宇宁",
       "tags": [
         {
           "label": "QQ音樂#7",
@@ -861,39 +891,16 @@
         {
           "label": "QQ音樂#6",
           "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#7",
-          "c": "tag-green"
         }
       ],
-      "count": 3
+      "count": 2
     },
     {
-      "name": "笨拙的冬",
-      "artist": "沙一汀EL/周翊然",
+      "name": "葡萄成熟时",
+      "artist": "陈奕迅",
       "tags": [
         {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#1",
-          "c": "tag-green"
-        },
-        {
-          "label": "網易雲#1",
-          "c": "tag-green"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "陪我爱到圣诞节后",
-      "artist": "TF_ING张子墨",
-      "tags": [
-        {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
@@ -904,30 +911,15 @@
       "count": 2
     },
     {
-      "name": "白日梦醒",
-      "artist": "陈小春",
+      "name": "自夸 (Live)",
+      "artist": "周深",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#10",
           "c": "tag-blue"
         },
         {
           "label": "QQ音樂#5",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "Santa Tell Me",
-      "artist": "Ariana Grande",
-      "tags": [
-        {
-          "label": "QQ音樂#8",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#8",
           "c": "tag-blue"
         }
       ],
