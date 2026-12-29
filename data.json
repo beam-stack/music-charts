@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 08:49",
+  "updated": "2026-12-30 06:31",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -21,50 +21,50 @@
         },
         {
           "rank": 3,
-          "name": "死了都要爱 (Live)",
-          "artist": "陈楚生/万妮达Vinida Weng",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "失心 (Heartbreak)",
-          "artist": "张真源",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
           "name": "笨拙的冬",
           "artist": "沙一汀EL/周翊然",
           "trend": "flat"
         },
         {
-          "rank": 6,
-          "name": "模特",
-          "artist": "李荣浩",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
-          "name": "Enough",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
+          "rank": 4,
           "name": "两个我们",
           "artist": "任立佳/千百顺",
           "trend": "flat"
         },
         {
+          "rank": 5,
+          "name": "99%",
+          "artist": "丁程鑫",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "失心 (Heartbreak)",
+          "artist": "张真源",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "缘分太浅 相逢太晚 (李宗斌)",
+          "artist": "李宗斌",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "模特",
+          "artist": "李荣浩",
+          "trend": "flat"
+        },
+        {
           "rank": 9,
-          "name": "陪我爱到圣诞节后",
-          "artist": "TF_ING张子墨",
+          "name": "死了都要爱 (Live)",
+          "artist": "陈楚生/万妮达Vinida Weng",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "圣诞结",
-          "artist": "陈奕迅",
+          "name": "Enough",
+          "artist": "周深",
           "trend": "flat"
         }
       ]
@@ -83,14 +83,14 @@
         },
         {
           "rank": 2,
-          "name": "我不难过",
-          "artist": "孙燕姿",
+          "name": "99%",
+          "artist": "丁程鑫",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "愿与愁",
-          "artist": "林俊杰",
+          "name": "我不难过",
+          "artist": "孙燕姿",
           "trend": "flat"
         },
         {
@@ -101,8 +101,8 @@
         },
         {
           "rank": 5,
-          "name": "One Last Run",
-          "artist": "马嘉祺",
+          "name": "愿与愁",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
@@ -113,26 +113,26 @@
         },
         {
           "rank": 7,
+          "name": "白日梦醒",
+          "artist": "陈小春",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "我还想她",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 8,
-          "name": "天龙八部之宿敌",
-          "artist": "许嵩",
-          "trend": "flat"
-        },
-        {
           "rank": 9,
-          "name": "慢性病 (Live)",
-          "artist": "周深/薛之谦",
+          "name": "模特",
+          "artist": "李荣浩",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "模特",
-          "artist": "李荣浩",
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "One Last Run",
-          "artist": "马嘉祺",
+          "name": "99%",
+          "artist": "丁程鑫",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "规矩 (RULES)",
-          "artist": "张艺兴",
+          "name": "我们非要这样不可吗",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "冬季末 (Merry Dec.)",
-          "artist": "袁一琦",
+          "name": "偏流行",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "主角",
-          "artist": "王菲",
+          "name": "要多无聊有多美好",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "死了都要爱 (Live)",
-          "artist": "陈楚生/万妮达Vinida Weng",
+          "name": "不知道说什么",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "忽略不计",
-          "artist": "许嵩",
+          "name": "吞",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "修炼爱情",
-          "artist": "林俊杰",
+          "name": "亲密有间",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "天份",
-          "artist": "薛之谦",
+          "name": "抓住我",
+          "artist": "张靓颖",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "너 때문에 미쳐 (因为你而疯了)",
-          "artist": "T-ara (티아라)",
+          "name": "所有的心跳",
+          "artist": "毛不易",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "模特",
-          "artist": "李荣浩",
+          "name": "一切会好的",
+          "artist": "张靓颖",
           "trend": "flat"
         }
       ]
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "网络歌手 - 人生棋子 (沧桑童声版)",
+          "name": "阿悄、朱元冰 - 因为遇见你",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "杨一琪 - 情人不甘恋人不愿",
+          "name": "白允y - 风清扬 (女生版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "王恩熙、芝士奶芙 - Like I Love You Slap-全曲",
+          "name": "李袁杰 - 清风万里候君来",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "TF_ING张子墨 - 陪我爱到圣诞节后",
+          "name": "正在进行石女士 - 我曾",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "L4NE、阿海、RANGE - Missing My Ghost (slow)",
+          "name": "久世经年 - 余生只珍重自己 (深情版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "吕口口 - 失忆",
+          "name": "江语晨 - 自讨没趣",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "阿悠悠 - 清风吹醒人间",
+          "name": "张靓颖 - 我们非要这样不可吗",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "洋澜一 - 相思 (最肯忘却古人诗)",
+          "name": "张靓颖 - 偏流行",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "小阿枫 - 雪落都是你",
+          "name": "糖晓苑 - 清风万里候君来 (深情版)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "张紫豪 - 称谓",
+          "name": "韩梓谦 - 自己的灯自己点",
           "artist": "",
           "trend": "flat"
         }
@@ -577,31 +577,31 @@
         },
         {
           "rank": 5,
-          "name": "李火火 - 只为见你一面",
+          "name": "许小青、郭野大叔 - 天菩萨 (我做错啥子嘛)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "周杰伦 - 圣诞星 (feat. 杨瑞代)",
+          "name": "李火火 - 只为见你一面",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "许小青、郭野大叔 - 天菩萨",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "文夫 - 有缘无份",
           "artist": "",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "江辰 - 伞",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "周深、薛之谦 - 慢性病 (Live)",
           "artist": "",
           "trend": "flat"
         },
@@ -695,55 +695,55 @@
         },
         {
           "rank": 2,
-          "name": "车轱辘919 - 陪伴",
+          "name": "何岩 - 心里下了一场雪",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "玉超云、大度 - 渔火归舟",
+          "name": "小春梅 - 要找就找贵州妹",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "Vàng A Vàng - Koj Nim Ua Siab Dub Txig Rau Kuv",
+          "name": "ReoNa - Amore (TV ver.)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "阿鱼 ｜罗小哥 - Tus Kuv Hlub (空灵纯音V1)",
+          "name": "DJ祈邈 - 诛仙台 (中式DJ动感纯享)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "DJ莹儿 - Колыбельная (摇篮曲)",
+          "name": "Wkkk、ACH - ELECTROSOULS (高燃混响)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "索漫 - 机甲交响曲",
+          "name": "爱唱歌的母脑斧 - 寂静的禾木",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "The Killer - White Lies",
+          "name": "404BPM、AGX4 - 偏生狂花向浔阳 (原声旋律)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "舒然Official - 等不起的余春娇",
+          "name": "Atlxs、MXZI、Itamar MC - MONTAGEM LADRAO (Explicit)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "long kaka、lwm tiam mam npig dua tshiab - tsi tau lawm mam ...",
+          "name": "DJ莹儿 - Колыбельная (摇篮曲)",
           "artist": "",
           "trend": "flat"
         }
@@ -752,19 +752,19 @@
   ],
   "cross": [
     {
-      "name": "模特",
-      "artist": "李荣浩",
+      "name": "99%",
+      "artist": "丁程鑫",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#10",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
         }
       ],
@@ -775,7 +775,7 @@
       "artist": "孙燕姿",
       "tags": [
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
@@ -794,7 +794,7 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#3",
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
@@ -809,46 +809,31 @@
       "count": 3
     },
     {
-      "name": "慢性病 (Live)",
-      "artist": "周深/薛之谦",
-      "tags": [
-        {
-          "label": "QQ音樂#1",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#9",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "死了都要爱 (Live)",
-      "artist": "陈楚生/万妮达Vinida Weng",
+      "name": "笨拙的冬",
+      "artist": "沙一汀EL/周翊然",
       "tags": [
         {
           "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
+          "label": "網易雲#2",
+          "c": "tag-green"
         }
       ],
       "count": 2
     },
     {
-      "name": "笨拙的冬",
-      "artist": "沙一汀EL/周翊然",
+      "name": "模特",
+      "artist": "李荣浩",
       "tags": [
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
-          "label": "網易雲#2",
-          "c": "tag-green"
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
         }
       ],
       "count": 2
@@ -863,21 +848,6 @@
         },
         {
           "label": "QQ音樂#2",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 2
-    },
-    {
-      "name": "One Last Run",
-      "artist": "马嘉祺",
-      "tags": [
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#1",
           "c": "tag-blue"
         }
       ],
@@ -903,12 +873,42 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
           "label": "QQ音樂#3",
           "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "tags": [
+        {
+          "label": "QQ音樂#10",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "所有的心跳",
+      "artist": "毛不易",
+      "tags": [
+        {
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
+        },
+        {
+          "label": "網易雲#8",
+          "c": "tag-green"
         }
       ],
       "count": 2
