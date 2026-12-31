@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 07:45",
+  "updated": "2027-01-01 06:25",
   "charts": [
     {
       "platform": "QQ音樂",
@@ -9,62 +9,62 @@
       "songs": [
         {
           "rank": 1,
+          "name": "摇滚圣徒",
+          "artist": "周杰伦/Hosea/Alan柯有伦/杨瑞代",
+          "trend": "flat"
+        },
+        {
+          "rank": 2,
           "name": "慢性病 (Live)",
           "artist": "周深/薛之谦",
           "trend": "flat"
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "name": "规矩 (RULES)",
+          "artist": "张艺兴",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "LIKE WOW",
+          "artist": "刘雨昕",
+          "trend": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "99%",
+          "artist": "丁程鑫",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
           "name": "Edge of the Knife",
           "artist": "周深",
           "trend": "flat"
         },
         {
-          "rank": 3,
-          "name": "Something",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "Headlights",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "Smile",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "Dumb",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
           "rank": 7,
-          "name": "两个我们",
-          "artist": "任立佳/千百顺",
+          "name": "傻子一样拼命爱你 (女版)",
+          "artist": "赵赵呀",
           "trend": "flat"
         },
         {
           "rank": 8,
+          "name": "谈日夜",
+          "artist": "张惠妹",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
           "name": "笨拙的冬",
           "artist": "沙一汀EL/周翊然",
           "trend": "flat"
         },
         {
-          "rank": 9,
-          "name": "缘分太浅 相逢太晚 (李宗斌)",
-          "artist": "李宗斌",
-          "trend": "flat"
-        },
-        {
           "rank": 10,
-          "name": "一个女人一生中的二十四小时",
-          "artist": "张靓颖",
+          "name": "寂寞烟火",
+          "artist": "朱婧汐Akini Jing",
           "trend": "flat"
         }
       ]
@@ -77,62 +77,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "Something",
-          "artist": "周深",
+          "name": "摇滚圣徒",
+          "artist": "周杰伦/Hosea/Alan柯有伦/杨瑞代",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "Headlights",
-          "artist": "周深",
+          "name": "雪落 And the Snow Falls",
+          "artist": "HOYO-MiX",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "Smile",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 4,
-          "name": "Dumb",
-          "artist": "周深",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "一眼万年",
-          "artist": "林俊杰",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
           "name": "愿与愁",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
-          "rank": 7,
-          "name": "我不难过",
-          "artist": "孙燕姿",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
-          "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-          "artist": "BESTie (베스티)",
-          "trend": "flat"
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "name": "白日梦醒",
           "artist": "陈小春",
           "trend": "flat"
         },
         {
-          "rank": 10,
+          "rank": 5,
+          "name": "我不难过",
+          "artist": "孙燕姿",
+          "trend": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artist": "BESTie (베스티)",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "一眼万年",
+          "artist": "林俊杰",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "我好像在哪见过你",
           "artist": "薛之谦",
+          "trend": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "模特",
+          "artist": "李荣浩",
+          "trend": "flat"
+        },
+        {
+          "rank": 10,
+          "name": "天龙八部之宿敌",
+          "artist": "许嵩",
           "trend": "flat"
         }
       ]
@@ -145,25 +145,25 @@
       "songs": [
         {
           "rank": 1,
-          "name": "葡萄成熟时",
+          "name": "圣诞结",
           "artist": "陈奕迅",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "一眼万年",
-          "artist": "林俊杰",
+          "name": "模特",
+          "artist": "李荣浩",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "我还想她",
+          "name": "愿与愁",
           "artist": "林俊杰",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "发如雪",
+          "name": "圣诞星 (feat. 杨瑞代)",
           "artist": "周杰伦",
           "trend": "flat"
         },
@@ -175,20 +175,20 @@
         },
         {
           "rank": 6,
-          "name": "愿与愁",
-          "artist": "林俊杰",
+          "name": "发如雪",
+          "artist": "周杰伦",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "红尘客栈",
+          "name": "晴天",
           "artist": "周杰伦",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "晴天",
-          "artist": "周杰伦",
+          "name": "江南",
+          "artist": "林俊杰",
           "trend": "flat"
         },
         {
@@ -199,8 +199,8 @@
         },
         {
           "rank": 10,
-          "name": "恋人",
-          "artist": "李荣浩",
+          "name": "天份",
+          "artist": "薛之谦",
           "trend": "flat"
         }
       ]
@@ -213,62 +213,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "Something",
-          "artist": "周深",
+          "name": "摇滚圣徒",
+          "artist": "周杰伦/Hosea/Alan柯有伦/杨瑞代",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "Headlights",
-          "artist": "周深",
+          "name": "谈日夜",
+          "artist": "张惠妹",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "Smile",
-          "artist": "周深",
+          "name": "雪落 And the Snow Falls",
+          "artist": "HOYO-MiX",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "Dumb",
-          "artist": "周深",
+          "name": "放在我肩上",
+          "artist": "张惠妹",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "Enough",
-          "artist": "周深",
+          "name": "里面",
+          "artist": "张惠妹",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "Edge of the Knife",
-          "artist": "周深",
+          "name": "我的烟蒂烧掉你的床",
+          "artist": "张惠妹",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "白首共此约",
-          "artist": "恋与深空",
+          "name": "今晚就睡在野火旁",
+          "artist": "侯明昊",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "天地龙鳞",
-          "artist": "王力宏",
+          "name": "木头人",
+          "artist": "张惠妹",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "Hot Shot",
-          "artist": "喻言",
+          "name": "散仙",
+          "artist": "门尼/英雄联盟",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "天份",
-          "artist": "薛之谦",
+          "name": "破掉",
+          "artist": "张惠妹",
           "trend": "flat"
         }
       ]
@@ -281,62 +281,62 @@
       "songs": [
         {
           "rank": 1,
-          "name": "慢性病  (Live)",
-          "artist": "周深/薛之谦",
+          "name": "24hours",
+          "artist": "JOSHUA",
           "trend": "flat"
         },
         {
           "rank": 2,
+          "name": "还没顾好我自己，怎样好好照顾妳",
+          "artist": "Gareth.T",
+          "trend": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "皇家蓝(ft. Rapeter)",
+          "artist": "程思源/Rapeter",
+          "trend": "flat"
+        },
+        {
+          "rank": 4,
           "name": "两 难",
           "artist": "加木",
           "trend": "flat"
         },
         {
-          "rank": 3,
+          "rank": 5,
           "name": "鱼",
           "artist": "冯政FireDrippin/李铭辰/FAKE持续输出/巴鲁斯",
           "trend": "flat"
         },
         {
-          "rank": 4,
-          "name": "笨拙的冬",
-          "artist": "沙一汀EL/周翊然",
-          "trend": "flat"
-        },
-        {
-          "rank": 5,
-          "name": "两难pt.2",
-          "artist": "加木",
-          "trend": "flat"
-        },
-        {
           "rank": 6,
-          "name": "Birthday",
-          "artist": "MISTERK",
+          "name": "하루하루",
+          "artist": "BIGBANG",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "深海",
-          "artist": "刘森",
+          "name": "写给黄淮",
+          "artist": "邵帅",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "尘埃",
-          "artist": "家家",
+          "name": "我说想见你",
+          "artist": "Fozik佛子克",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "Baby boy",
-          "artist": "Rhett",
+          "name": "我只懂",
+          "artist": "Gareth.T",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "天份",
-          "artist": "薛之谦",
+          "name": "你永远是我的宝贝，宝贝",
+          "artist": "康姆士COM'Z/蒙牛",
           "trend": "flat"
         }
       ]
@@ -385,26 +385,26 @@
         },
         {
           "rank": 7,
+          "name": "我说想见你",
+          "artist": "Fozik佛子克",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "幻恋",
           "artist": "极品贵女彐",
           "trend": "flat"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "婚书烬  (Live)",
           "artist": "喻言/薛之谦",
           "trend": "flat"
         },
         {
-          "rank": 9,
-          "name": "把烦恼带走",
-          "artist": "ZT",
-          "trend": "flat"
-        },
-        {
           "rank": 10,
-          "name": "归兮归兮（恨天地）",
-          "artist": "倪浩毅/姜洄",
+          "name": "你的微笑 (live)",
+          "artist": "徐洁儿/毛不易",
           "trend": "flat"
         }
       ]
@@ -417,14 +417,14 @@
       "songs": [
         {
           "rank": 1,
-          "name": "因为你还喜欢",
-          "artist": "知晏",
+          "name": "两 难",
+          "artist": "加木",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "两 难",
-          "artist": "加木",
+          "name": "因为你还喜欢",
+          "artist": "知晏",
           "trend": "flat"
         },
         {
@@ -447,8 +447,8 @@
         },
         {
           "rank": 6,
-          "name": "如果呢",
-          "artist": "郑润泽",
+          "name": "罗生门（Follow）",
+          "artist": "梨冻紧/Wiz_H张子豪",
           "trend": "flat"
         },
         {
@@ -485,61 +485,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "刘纯 - 一包红塔山 (回望版)",
+          "name": "周杰伦、Hosea、Alan柯有伦、杨瑞代 - 摇滚圣徒",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "任夏 - 别把自己困在过去",
+          "name": "张惠妹 - 谈日夜",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "李舒颜 - 风那么冷吹得我心好疼",
+          "name": "张惠妹 - 木头人",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "于洋 - 爱不能爱放不能放",
+          "name": "张惠妹 - 我不会放弃你",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "吕口口 - 浪人的戏码",
+          "name": "李火火 - 只为见你一面",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 6,
-          "name": "许小青、郭野大叔 - 天菩萨 (我做错啥子嘛)",
+          "name": "小敏子Remix - 我们都挺好",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 7,
-          "name": "落日酒馆 - 故乡的月 (微醺版)",
+          "name": "李雨婷 - 总以为来日方长",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 8,
-          "name": "7past、达娃卓尕 - 花落成伤 (藏音合唱版)",
+          "name": "李舒颜 - 风那么冷吹得我心好疼",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "伊恋 - 我好想你却不能去找你",
+          "name": "吕口口 - 恋火的飞蛾",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "周深 - Something",
+          "name": "肖白_ - 爱你不少也不多",
           "artist": "",
           "trend": "flat"
         }
@@ -595,19 +595,19 @@
         },
         {
           "rank": 8,
-          "name": "江辰 - 伞",
+          "name": "周杰伦、Hosea、Alan柯有伦、杨瑞代 - 摇滚圣徒",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 9,
-          "name": "林俊杰 - 一眼万年",
+          "name": "江辰 - 伞",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 10,
-          "name": "周深、薛之谦 - 慢性病 (Live)",
+          "name": "林俊杰 - 愿与愁",
           "artist": "",
           "trend": "flat"
         }
@@ -689,61 +689,61 @@
       "songs": [
         {
           "rank": 1,
-          "name": "玉超云、大度 - 渔火归舟",
+          "name": "车轱辘919 - 陪伴",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 2,
-          "name": "王思雨 - 雨夜拉萨河",
+          "name": "小春梅 - 要找就找贵州妹",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 3,
-          "name": "何岩 - 心里下了一场雪",
+          "name": "ReoNa - Amore (TV ver.)",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 4,
-          "name": "爱唱歌的母脑斧 - 寂静的禾木",
+          "name": "舒然Official - 等不起的余春娇",
           "artist": "",
           "trend": "flat"
         },
         {
           "rank": 5,
-          "name": "DJLXSTSKILLA、DJ JOH4N ORIGINA - MONTAGEM TACA LANZO ALT (U...",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 6,
-          "name": "余火火 - 你什么都不懂",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 7,
-          "name": "车轱辘919 - 东北欢迎你",
-          "artist": "",
-          "trend": "flat"
-        },
-        {
-          "rank": 8,
           "name": "知晏 - 心愿",
           "artist": "",
           "trend": "flat"
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "name": "冯帅龙 - 玉石俱焚",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "DJ莹儿 - Колыбельная (摇篮曲)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
+          "rank": 8,
           "name": "艺佳人 - 失信的承诺绝情的你",
           "artist": "",
           "trend": "flat"
         },
         {
+          "rank": 9,
+          "name": "河南表哥 - 若能借风再见你一面 (深情版)",
+          "artist": "",
+          "trend": "flat"
+        },
+        {
           "rank": 10,
-          "name": "long kaka、lwm tiam mam npig dua tshiab - tsi tau lawm mam ...",
+          "name": "Tinker Bell - KUV TSIS XAV NCAIM KOJ",
           "artist": "",
           "trend": "flat"
         }
@@ -752,13 +752,9 @@
   ],
   "cross": [
     {
-      "name": "Something",
-      "artist": "周深",
+      "name": "摇滚圣徒",
+      "artist": "周杰伦/Hosea/Alan柯有伦/杨瑞代",
       "tags": [
-        {
-          "label": "QQ音樂#3",
-          "c": "tag-blue"
-        },
         {
           "label": "QQ音樂#1",
           "c": "tag-blue"
@@ -766,82 +762,10 @@
         {
           "label": "QQ音樂#1",
           "c": "tag-blue"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "Headlights",
-      "artist": "周深",
-      "tags": [
-        {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#1",
           "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#2",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "Smile",
-      "artist": "周深",
-      "tags": [
-        {
-          "label": "QQ音樂#5",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#3",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#3",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "Dumb",
-      "artist": "周深",
-      "tags": [
-        {
-          "label": "QQ音樂#6",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
-        },
-        {
-          "label": "QQ音樂#4",
-          "c": "tag-blue"
-        }
-      ],
-      "count": 3
-    },
-    {
-      "name": "笨拙的冬",
-      "artist": "沙一汀EL/周翊然",
-      "tags": [
-        {
-          "label": "QQ音樂#8",
-          "c": "tag-blue"
-        },
-        {
-          "label": "網易雲#4",
-          "c": "tag-green"
-        },
-        {
-          "label": "網易雲#2",
-          "c": "tag-green"
         }
       ],
       "count": 3
@@ -851,11 +775,11 @@
       "artist": "林俊杰",
       "tags": [
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         },
         {
@@ -870,7 +794,7 @@
       "artist": "孙燕姿",
       "tags": [
         {
-          "label": "QQ音樂#7",
+          "label": "QQ音樂#5",
           "c": "tag-blue"
         },
         {
@@ -885,30 +809,45 @@
       "count": 3
     },
     {
-      "name": "Edge of the Knife",
-      "artist": "周深",
+      "name": "谈日夜",
+      "artist": "张惠妹",
       "tags": [
         {
-          "label": "QQ音樂#2",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
-          "label": "QQ音樂#6",
+          "label": "QQ音樂#2",
           "c": "tag-blue"
         }
       ],
       "count": 2
     },
     {
-      "name": "一眼万年",
-      "artist": "林俊杰",
+      "name": "笨拙的冬",
+      "artist": "沙一汀EL/周翊然",
       "tags": [
         {
-          "label": "QQ音樂#5",
+          "label": "QQ音樂#9",
           "c": "tag-blue"
         },
         {
+          "label": "網易雲#2",
+          "c": "tag-green"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "雪落 And the Snow Falls",
+      "artist": "HOYO-MiX",
+      "tags": [
+        {
           "label": "QQ音樂#2",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#3",
           "c": "tag-blue"
         }
       ],
@@ -919,12 +858,57 @@
       "artist": "薛之谦",
       "tags": [
         {
-          "label": "QQ音樂#10",
+          "label": "QQ音樂#8",
           "c": "tag-blue"
         },
         {
           "label": "QQ音樂#5",
           "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "模特",
+      "artist": "李荣浩",
+      "tags": [
+        {
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#2",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "tags": [
+        {
+          "label": "QQ音樂#10",
+          "c": "tag-blue"
+        },
+        {
+          "label": "QQ音樂#9",
+          "c": "tag-blue"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "两 难",
+      "artist": "加木",
+      "tags": [
+        {
+          "label": "網易雲#4",
+          "c": "tag-green"
+        },
+        {
+          "label": "網易雲#1",
+          "c": "tag-green"
         }
       ],
       "count": 2
